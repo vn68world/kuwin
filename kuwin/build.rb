@@ -23,6 +23,7 @@ PAGES = [
   {file:'dang-nhap-kuwin.html',slug:'dang-nhap-kuwin',nav:'Đăng Nhập Kuwin',published_at:'2026-11-25',modified_at:'2026-11-25'},
   {file:'lay-mat-khau-kuwin.html',slug:'lay-mat-khau-kuwin',nav:'Lấy Mật Khẩu Kuwin',published_at:'2026-12-03',modified_at:'2026-12-03'},
   {file:'cach-cap-nhat-app-kuwin.html',slug:'cach-cap-nhat-app-kuwin',nav:'Cách Cập Nhật App Kuwin',published_at:'2026-12-10',modified_at:'2026-12-10'},
+  {file:'dang-ky-loi.html',slug:'dang-ky-loi',nav:'Kuwin Đăng Ký Lỗi',parent_slug:'dang-ky',published_at:'2026-12-16',modified_at:'2026-12-16',trailing_slash:true},
   {file:'gioi-thieu.html',slug:'gioi-thieu',nav:'Giới Thiệu'},
   {file:'lien-he.html',slug:'lien-he',nav:'Liên Hệ'},
   {file:'dieu-khoan-su-dung.html',slug:'dieu-khoan-su-dung',nav:'Điều Khoản Sử Dụng'},
@@ -31,8 +32,17 @@ PAGES = [
 IMAGE_PLACEMENT_OVERRIDES = {
   'gioi-thieu.html' => {
     'gioi-thieu-kuwin-chuyen-muc.webp' => 'Nguồn thông tin và nguyên tắc biên tập của Kuwingame'
+  },
+  'dang-ky-loi.html' => {
+    'kuwin-dang-ky-loi-kiem-tra.webp' => 'Xác Nhận Trạng Thái Sau Khi Gửi Thông Tin',
+    'kuwin-dang-ky-loi-bao-mat.webp' => 'Lưu Ý Bảo Mật Khi Xử Lý Lỗi Đăng Ký Kuwin'
   }
 }
+
+def page_path(page)
+  return '/' if page[:slug].to_s.empty?
+  "/#{page[:slug]}#{page[:trailing_slash] ? '/' : ''}"
+end
 
 HEADER = <<~HTML
   <header class="site-header">
@@ -113,28 +123,55 @@ def article_body(data, page_file = nil)
   end || blocks.length)
   inserts = Hash.new { |h, k| h[k] = [] }
   headings = blocks.each_index.select { |i| blocks[i]['type'] == 'p' && blocks[i]['level'] == 2 }
-  toc_enabled = page_file && %w[kuwin-web.html dang-nhap-kuwin.html lay-mat-khau-kuwin.html cach-cap-nhat-app-kuwin.html].include?(page_file)
-  toc_items = (toc_enabled ? blocks.each_index : []).map do |i|
-    block = blocks[i]
-    next if faq_start && i >= faq_start
-    next unless block['type'] == 'p' && [2, 3].include?(block['level'].to_i) && !block['text'].match?(/câu hỏi|faq/i)
-    [i, block['text'], block['level'].to_i]
-  end.compact
+  toc_enabled = page_file && %w[kuwin-web.html dang-nhap-kuwin.html lay-mat-khau-kuwin.html cach-cap-nhat-app-kuwin.html dang-ky-loi.html].include?(page_file)
+  toc_items = []
+  if toc_enabled
+    blocks.each_index do |i|
+      block = blocks[i]
+      next unless block['type'] == 'p'
+      level = block['level'].to_i
+      if faq_start && i == faq_start
+        toc_items << [i, block['text'], 2]
+      elsif faq_start && i > faq_start && i < faq_end
+        toc_items << [i, block['text'], 3] if level == 3
+      elsif [2, 3].include?(level) && !block['text'].match?(/câu hỏi|faq/i)
+        toc_items << [i, block['text'], level]
+      end
+    end
+  end
   toc = if toc_items.any?
     section_number = 0
     subsection_number = 0
-    items = toc_items.map do |index, title, level|
+    items = +''
+    parent_open = false
+    children_open = false
+    toc_items.each do |index, title, level|
       if level == 2
+        if children_open
+          items << '</ol>'
+          children_open = false
+        end
+        items << '</li>' if parent_open
         section_number += 1
         subsection_number = 0
         number = section_number.to_s
+        items << %(<li class="toc-level-2"><a href="#article-section-#{index}"><span class="toc-number">#{number}</span> #{esc(title)}</a>)
+        parent_open = true
       else
         subsection_number += 1
         number = "#{section_number}.#{subsection_number}"
+        if parent_open
+          unless children_open
+            items << '<ol>'
+            children_open = true
+          end
+          items << %(<li class="toc-level-3"><a href="#article-section-#{index}"><span class="toc-number">#{number}</span> #{esc(title)}</a></li>)
+        end
       end
-      %(<li class="toc-level-#{level}"><a href="#article-section-#{index}"><span class="toc-number">#{number}</span> #{esc(title)}</a></li>)
-    end.join
-    %(<nav class="article-toc" aria-label="Table of contents"><details open><summary><span>Contents</span> <span class="toc-toggle-label"><span class="toc-hide">[ hide ]</span><span class="toc-show">[ show ]</span></span></summary><ol>#{items}</ol></details></nav>)
+    end
+    items << '</ol>' if children_open
+    items << '</li>' if parent_open
+    %(<nav class="article-toc" aria-label="Mục lục bài viết"><details open><summary><span>Mục lục</span> <span class="toc-toggle-label"><span class="toc-hide">[ thu gọn ]</span><span class="toc-show">[ mở rộng ]</span></span></summary><ol>#{items}</ol></details></nav>)
   else
     ''
   end
@@ -265,7 +302,7 @@ def faq_markup(data)
         j += 1
       end
       unless answer_text.empty?
-        questions << {'q'=>b['text'], 'a'=>answer_text.join(' '), 'html'=>answer_html.join(' ')}
+        questions << {'q'=>b['text'], 'a'=>answer_text.join(' '), 'html'=>answer_html.join(' '), 'id'=>"article-section-#{i}"}
         found_question = true
       end
       i = j
@@ -274,7 +311,7 @@ def faq_markup(data)
       if answer && answer['type'] == 'p' && answer['level'].to_i.zero?
         rendered_answer = inline_html(answer)
         answer_html = answer['quote'] ? "<blockquote>#{rendered_answer}</blockquote>" : "<p>#{rendered_answer}</p>"
-        questions << {'q'=>b['text'], 'a'=>answer['text'], 'html'=>answer_html}
+        questions << {'q'=>b['text'], 'a'=>answer['text'], 'html'=>answer_html, 'id'=>"article-section-#{i}"}
         found_question = true
         i += 2
       else
@@ -289,7 +326,7 @@ def faq_markup(data)
       i += 1
     end
   end
-  items_html = questions.map { |q| "<details class=\"faq-item\"><summary>#{esc(q['q'])}</summary><div class=\"faq-answer\">#{q['html']}</div></details>" }.join
+  items_html = questions.map { |q| "<details class=\"faq-item\"><summary id=\"#{esc(q['id'])}\">#{esc(q['q'])}</summary><div class=\"faq-answer\">#{q['html']}</div></details>" }.join
   html = leading_html.join + items_html + trailing_html.join
   [html, questions, title]
 end
@@ -309,7 +346,9 @@ PAGES.each do |page|
   data = ARTICLE_DATA.fetch(page[:file])
   faq_html, faq_items, faq_title = faq_markup(data)
   end
-  canonical = page[:slug].empty? ? 'https://kuwingame.co.com/' : "https://kuwingame.co.com/#{page[:slug]}"
+  canonical = "https://kuwingame.co.com#{page_path(page)}"
+  faq_heading_index = data.fetch('body', []).each_index.find { |i| faq_block?(data['body'][i]) }
+  faq_title_id = faq_heading_index ? "article-section-#{faq_heading_index}" : ''
   published_time = page[:published_at] && "#{page[:published_at]}T00:00:00+07:00"
   modified_time = page[:modified_at] && "#{page[:modified_at]}T00:00:00+07:00"
   date_meta = published_time ? "<meta property=\"article:published_time\" content=\"#{published_time}\"><meta property=\"article:modified_time\" content=\"#{modified_time}\">" : ''
@@ -317,6 +356,8 @@ PAGES.each do |page|
     ''
   elsif page[:slug] == 'cach-cap-nhat-app-kuwin'
     '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Kuwin</a><span aria-hidden="true"> › </span><a href="/tai-kuwin">Tải Kuwin</a><span aria-hidden="true"> › </span><span aria-current="page">'+esc(page[:nav])+'</span></nav>'
+  elsif page[:parent_slug]
+    '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Kuwin</a><span aria-hidden="true"> › </span><a href="/'+esc(page[:parent_slug])+'">Đăng Ký</a><span aria-hidden="true"> › </span><span aria-current="page">'+esc(page[:nav])+'</span></nav>'
   else
     '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Kuwin</a><span aria-hidden="true"> › </span><span aria-current="page">'+esc(page[:nav])+'</span></nav>'
   end
@@ -344,14 +385,14 @@ PAGES.each do |page|
       post_date = Date.parse(post_page.fetch(:published_at))
       <<~CARD
         <article class="blog-card">
-          <a class="blog-card-image" href="/#{post_page[:slug]}" aria-label="Đọc bài #{esc(post['title'])}">
+          <a class="blog-card-image" href="#{page_path(post_page)}" aria-label="Đọc bài #{esc(post['title'])}">
             <img src="/assets/#{esc(image['filename'])}" alt="#{esc(clean_image_label(image['alt']))}" title="#{esc(clean_image_label(image['title']))}" subject="#{esc(clean_image_label(image['subject']))}" loading="lazy">
           </a>
           <div class="blog-card-content">
             <time class="blog-card-date" datetime="#{post_date.iso8601}">#{post_date.strftime('%d/%m/%Y')}</time>
-            <h2><a href="/#{post_page[:slug]}">#{esc(post['title'])}</a></h2>
+            <h2><a href="#{page_path(post_page)}">#{esc(post['title'])}</a></h2>
             <p>#{esc(post['description'])}</p>
-            <a class="blog-card-more" href="/#{post_page[:slug]}">Đọc bài viết <span aria-hidden="true">→</span></a>
+            <a class="blog-card-more" href="#{page_path(post_page)}">Đọc bài viết <span aria-hidden="true">→</span></a>
           </div>
         </article>
       CARD
@@ -382,7 +423,7 @@ PAGES.each do |page|
     links = latest.map do |entry|
       post = ARTICLE_DATA.fetch(entry[:file]); date = Date.parse(entry[:published_at])
       image = post.fetch('images').first
-      %(<li><a class="blog-sidebar-thumb" href="/#{entry[:slug]}" aria-label="#{esc(post['title'])}"><img src="/assets/#{esc(image['filename'])}" alt="#{esc(clean_image_label(image['alt']))}" title="#{esc(clean_image_label(image['title']))}" subject="#{esc(clean_image_label(image['subject']))}" loading="lazy"></a><div class="blog-sidebar-copy"><time datetime="#{date.iso8601}">#{date.strftime('%d/%m/%Y')}</time><a href="/#{entry[:slug]}">#{esc(post['title'])}</a></div></li>)
+      %(<li><a class="blog-sidebar-thumb" href="#{page_path(entry)}" aria-label="#{esc(post['title'])}"><img src="/assets/#{esc(image['filename'])}" alt="#{esc(clean_image_label(image['alt']))}" title="#{esc(clean_image_label(image['title']))}" subject="#{esc(clean_image_label(image['subject']))}" loading="lazy"></a><div class="blog-sidebar-copy"><time datetime="#{date.iso8601}">#{date.strftime('%d/%m/%Y')}</time><a href="#{page_path(entry)}">#{esc(post['title'])}</a></div></li>)
     end.join
     blog_sidebar = %(<aside class="blog-sidebar"><h2>Bài viết Blog mới nhất KUWIN</h2><ul>#{links}</ul></aside>)
   end
@@ -392,7 +433,7 @@ PAGES.each do |page|
     recent_cards = recent_posts.map do |entry|
       post = ARTICLE_DATA.fetch(entry[:file]); image = post.fetch('images').first
       date = Date.parse(entry[:published_at])
-      %(<article class="blog-card"><a class="blog-card-image" href="/#{entry[:slug]}"><img src="/assets/#{esc(image['filename'])}" alt="#{esc(clean_image_label(image['alt']))}" title="#{esc(clean_image_label(image['title']))}" subject="#{esc(clean_image_label(image['subject']))}" loading="lazy"></a><div class="blog-card-content"><time class="blog-card-date" datetime="#{date.iso8601}">#{date.strftime('%d/%m/%Y')}</time><h3><a href="/#{entry[:slug]}">#{esc(post['title'])}</a></h3><p>#{esc(post['description'])}</p><a class="blog-card-more" href="/#{entry[:slug]}">Đọc bài viết →</a></div></article>)
+      %(<article class="blog-card"><a class="blog-card-image" href="#{page_path(entry)}"><img src="/assets/#{esc(image['filename'])}" alt="#{esc(clean_image_label(image['alt']))}" title="#{esc(clean_image_label(image['title']))}" subject="#{esc(clean_image_label(image['subject']))}" loading="lazy"></a><div class="blog-card-content"><time class="blog-card-date" datetime="#{date.iso8601}">#{date.strftime('%d/%m/%Y')}</time><h3><a href="#{page_path(entry)}">#{esc(post['title'])}</a></h3><p>#{esc(post['description'])}</p><a class="blog-card-more" href="#{page_path(entry)}">Đọc bài viết →</a></div></article>)
     end.join
     recent_blog_section = %(<section class="recent-blog content-wrap"><h2>Bài viết Blog mới nhất</h2><div class="blog-carousel" data-blog-carousel><button class="blog-carousel-button blog-carousel-prev" type="button" aria-label="Bài viết trước" data-carousel-prev>‹</button><div class="blog-grid" data-carousel-track>#{recent_cards}</div><button class="blog-carousel-button blog-carousel-next" type="button" aria-label="Bài viết tiếp theo" data-carousel-next>›</button></div></section>)
   else
@@ -408,13 +449,20 @@ PAGES.each do |page|
     <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="#{esc(data['title'])}"><meta name="twitter:description" content="#{esc(data['description'])}"><meta name="twitter:image" content="#{featured_url}">
     #{page[:slug].empty? ? '<link rel="preload" as="image" href="/assets/kunwin-banner.webp" fetchpriority="high">' : ''}
     <link rel="stylesheet" href="/assets/css/site.css"><script src="/assets/js/site.js" defer></script></head>
-    <body class="#{page[:listing] ? 'blog-listing-page' : ''}">#{HEADER}#{hero}#{breadcrumb}<main class="content-wrap #{blog_sidebar.empty? ? '' : 'blog-article-layout'}"><article class="article">#{article_content}#{faq_html.empty? ? '' : '<section class="faq"><h2>'+esc(faq_title)+'</h2>'+faq_html+'</section>'}</article>#{blog_sidebar}</main>#{recent_blog_section}#{FOOTER}
+    <body class="#{page[:listing] ? 'blog-listing-page' : ''}">#{HEADER}#{hero}#{breadcrumb}<main class="content-wrap #{blog_sidebar.empty? ? '' : 'blog-article-layout'}"><article class="article">#{article_content}#{faq_html.empty? ? '' : '<section class="faq"><h2 id="'+esc(faq_title_id)+'">'+esc(faq_title)+'</h2>'+faq_html+'</section>'}</article>#{blog_sidebar}</main>#{recent_blog_section}#{FOOTER}
     #{faq_items.empty? ? '' : '<script type="application/ld+json">'+JSON.generate({'@context'=>'https://schema.org','@type'=>'FAQPage','mainEntity'=>faq_items.map{|q|{'@type'=>'Question','name'=>q['q'],'acceptedAnswer'=>{'@type'=>'Answer','text'=>q['a']}}}})+'</script>'}
     </body></html>
   HTML
+  # Keep root-page assets relative for file-based previews; nested route pages
+  # use parent-relative assets so both file previews and trailing-slash URLs work.
   flat_html = html.gsub('href="/assets/', 'href="assets/').gsub('src="/assets/', 'src="assets/')
   File.write(File.join(ROOT, page[:file]), flat_html)
-  unless page[:slug].empty?
+  if page[:trailing_slash]
+    route_dir = File.join(ROOT, page[:slug])
+    FileUtils.mkdir_p(route_dir)
+    route_html = html.gsub('href="/assets/', 'href="../assets/').gsub('src="/assets/', 'src="../assets/')
+    File.write(File.join(route_dir, 'index.html'), route_html)
+  elsif !page[:slug].empty?
     route_dir = File.join(ROOT, page[:slug])
     route_index = File.join(route_dir, 'index.html')
     # Avoid a same-named directory: many hosts auto-redirect /slug to /slug/,
@@ -429,11 +477,10 @@ end
 FileUtils.mkdir_p(File.join(ROOT, 'templates'))
 File.write(File.join(ROOT, 'templates/header.html'), HEADER)
 File.write(File.join(ROOT, 'templates/footer.html'), FOOTER)
-%w[_redirects .htaccess].each do |routing_file|
-  path = File.join(ROOT, routing_file)
-  File.delete(path) if File.file?(path)
-end
-urls = PAGES.map { |p| "  <url><loc>https://kuwingame.co.com/#{p[:slug]}</loc><changefreq>weekly</changefreq><priority>#{p[:slug].empty? ? '1.0' : '0.8'}</priority></url>" }.join("\n")
+urls = PAGES.map do |p|
+  lastmod = p[:modified_at] ? "<lastmod>#{p[:modified_at]}</lastmod>" : ''
+  "  <url><loc>https://kuwingame.co.com#{page_path(p)}</loc>#{lastmod}<changefreq>weekly</changefreq><priority>#{p[:slug].empty? ? '1.0' : '0.8'}</priority></url>"
+end.join("\n")
 File.write(File.join(ROOT, 'sitemap.xml'), "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n#{urls}\n</urlset>\n")
 File.write(File.join(ROOT, 'robots.txt'), "User-agent: *\nAllow: /\nSitemap: https://kuwingame.co.com/sitemap.xml\n")
 puts "Generated #{PAGES.length} pages from the original DOCX articles."

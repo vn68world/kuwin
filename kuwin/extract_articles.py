@@ -23,6 +23,7 @@ DOCS = {
     'dang-nhap-kuwin.html': 'dang-nhap-kuwin.docx',
     'lay-mat-khau-kuwin.html': 'lay-mat-khau-kuwin.docx',
     'cach-cap-nhat-app-kuwin.html': 'cach-cap-nhat-app-kuwin.docx',
+    'dang-ky-loi.html': 'dang-ky-loi.docx',
     'gioi-thieu.html': 'gioi-thieu.docx',
     'lien-he.html': 'lien-he.docx',
     'dieu-khoan-su-dung.html': 'dieu-khoan-su-dung.docx',

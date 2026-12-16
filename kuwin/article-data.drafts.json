@@ -1,0 +1,2526 @@
+{
+  "xac-suat-tai-xiu.html": {
+    "source": "xac-suat-tai-xiu.docx",
+    "title": "Xác Suất Tài Xỉu Bao Nhiêu? Vì Sao 48,61% Mà Không Phải 50%",
+    "description": "Xác suất tài xỉu được tính từ 216 kết quả của ba xúc xắc: công thức 105/216, vai trò của bộ ba đồng nhất và bảng tổng điểm 3–18. Đọc để tự kiểm tra con số.",
+    "images": [
+      {
+        "filename": "xac-suat-tai-xiu-216-ket-qua.svg",
+        "alt": "Minh họa xác suất tài xỉu từ 216 kết quả của ba xúc xắc",
+        "title": "Bảng xác suất tài xỉu theo 216 kết quả của ba viên xúc xắc",
+        "subject": "Xác suất tài xỉu: sơ đồ 216 kết quả của ba viên xúc xắc",
+        "placement": "引言"
+      },
+      {
+        "filename": "xac-suat-tai-xiu-tong-diem-3-18.svg",
+        "alt": "Biểu đồ cột xác suất tài xỉu, cao nhất ở tổng điểm 10 và 11",
+        "title": "Xác suất tài xỉu: tổng điểm 10 và 11 xuất hiện nhiều nhất",
+        "subject": "Biểu đồ xác suất tài xỉu theo tổng điểm xúc xắc từ 3 đến 18",
+        "placement": "Xác Suất Tổng Điểm Xúc Xắc Từ 3 Đến 18 Khác Nhau Thế Nào?"
+      },
+      {
+        "filename": "xac-suat-tai-xiu-48-61-phan-tram.svg",
+        "alt": "Bảng xác suất tài xỉu: Tài 48,61%, Xỉu 48,61%, bộ ba 2,78%",
+        "title": "Xác suất tài xỉu: 48,61% vì bộ ba đồng nhất chiếm 2,78%",
+        "subject": "Bảng so sánh xác suất tài xỉu 48,61% và 50% theo ba mô hình",
+        "placement": "Xác Suất, Tỷ Lệ Trả Thưởng Và RTP: Đọc Con Số Trên Nền Tảng Thế Nào?"
+      }
+    ],
+    "body": [
+      {
+        "type": "p",
+        "level": 1,
+        "text": "Xác Suất Tài Xỉu – Cách Tính Từ 216 Kết Quả Của Ba Viên Xúc Xắc",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác Suất Tài Xỉu – Cách Tính Từ 216 Kết Quả Của Ba Viên Xúc Xắc",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Bạn đang xem bảng kết quả Tài Xỉu và thấy Tài ra liền năm lượt. Trong đầu bật ra ngay một câu hỏi: lượt sau chắc phải là Xỉu rồi nhỉ? Hoặc một thắc mắc khác: hai cửa trông cân như vậy, sao con số công bố lại không phải 50%?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Bạn đang xem bảng kết quả Tài Xỉu và thấy Tài ra liền năm lượt. Trong đầu bật ra ngay một câu hỏi: lượt sau chắc phải là Xỉu rồi nhỉ? Hoặc một thắc mắc khác: hai cửa trông cân như vậy, sao con số công bố lại không phải 50%?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Trong bài về Tài Xỉu Đổi Thưởng, chúng tôi có nhắc đến con số 48,61%. Bài này giải thích nó bằng toán, không bằng mẹo. Ta sẽ đi từ 216 kết quả của ba xúc xắc đến xác suất tài xỉu, rồi xem con số ấy nói được gì và không nói được gì.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Trong bài về",
+            "href": ""
+          },
+          {
+            "text": " ",
+            "href": "/tai-xiu"
+          },
+          {
+            "text": "Tài Xỉu Đổi Thưởng",
+            "href": "/tai-xiu"
+          },
+          {
+            "text": ", chúng tôi có nhắc đến con số 48,61%. Bài này giải thích nó bằng toán, không bằng mẹo. Ta sẽ đi từ 216 kết quả của ba xúc xắc đến xác suất tài xỉu, rồi xem con số ấy nói được gì và không nói được gì.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Xác Suất 3 Xúc Xắc: Giả Định Và Vì Sao Có Đúng 216 Kết Quả?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác Suất 3 Xúc Xắc: Giả Định Và Vì Sao Có Đúng 216 Kết Quả?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Mô hình ba xúc xắc cần những điều kiện nào?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Mô hình ba xúc xắc cần những điều kiện nào?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Mô hình giả định ba viên xúc xắc công bằng, mỗi viên có sáu mặt và các mặt có cơ hội như nhau. Không viên nào bị lệch, không mặt nào “nặng” hơn.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Mô hình giả định ba viên xúc xắc công bằng, mỗi viên có sáu mặt và các mặt có cơ hội như nhau. Không viên nào bị lệch, không mặt nào “nặng” hơn.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Cần phân biệt hai kiểu độc lập. Trong cùng một lượt tung, kết quả của viên này không ảnh hưởng đến hai viên còn lại. Giữa các lượt tung, kết quả lượt trước cũng không tác động đến lượt sau.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Cần phân biệt hai kiểu độc lập. Trong cùng một lượt tung, kết quả của viên này không ảnh hưởng đến hai viên còn lại. Giữa các lượt tung, kết quả lượt trước cũng không tác động đến lượt sau.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Tất cả đều là xác suất lý thuyết, nên chưa chắc trùng với tần suất thực tế ở một nền tảng cụ thể. Luật chơi khác đi thì con số cũng khác theo.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Tất cả đều là xác suất lý thuyết, nên chưa chắc trùng với tần suất thực tế ở một nền tảng cụ thể. Luật chơi khác đi thì con số cũng khác theo.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "216 kết quả đến từ đâu?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "216 kết quả đến từ đâu?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Mỗi viên có 6 khả năng, nên ba viên cho 6 × 6 × 6 = 216 kết quả. Đây là kết quả có thứ tự. Chẳng hạn 1-2-3 và 3-2-1 cùng tổng 6, nhưng vẫn là hai kết quả khác nhau.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Mỗi viên có 6 khả năng, nên ba viên cho 6 × 6 × 6 = 216 kết quả. Đây là kết quả có thứ tự. Chẳng hạn 1-2-3 và 3-2-1 cùng tổng 6, nhưng vẫn là hai kết quả khác nhau.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Đừng hiểu nhầm 216 là số tổng điểm. Tổng điểm chỉ chạy từ 3 đến 18. Còn 216 là số cách để tạo ra các tổng điểm đó.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Đừng hiểu nhầm 216 là số tổng điểm. Tổng điểm chỉ chạy từ 3 đến 18. Còn 216 là số cách để tạo ra các tổng điểm đó.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Công thức rất gọn: xác suất = số kết quả thỏa điều kiện ÷ 216. Bạn có thể tự kiểm tra mọi con số trong bài bằng công thức này.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Công thức rất gọn: xác suất = số kết quả thỏa điều kiện ÷ 216. Bạn có thể tự kiểm tra mọi con số trong bài bằng công thức này.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Chẳng hạn, tung 100 lượt mà Tài xuất hiện 55 lần vẫn là chuyện có thể xảy ra. Với mẫu ngắn, tần suất thường lệch khỏi lý thuyết. Xác suất của mỗi lượt thì không vì thế mà đổi.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Chẳng hạn, tung 100 lượt mà Tài xuất hiện 55 lần vẫn là chuyện có thể xảy ra. Với mẫu ngắn, tần suất thường lệch khỏi lý thuyết. Xác suất của mỗi lượt thì không vì thế mà đổi.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Xác Suất Tài Xỉu Là Bao Nhiêu? Vì Sao Không Phải 50%?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác Suất Tài Xỉu Là Bao Nhiêu? Vì Sao Không Phải 50%?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Đáp án trước, giải thích sau. Bảng dưới đây là con số bạn đang tìm.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Đáp án trước, giải thích sau. Bảng dưới đây là con số bạn đang tìm.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Cửa",
+            "Số kết quả",
+            "Xác suất lý thuyết"
+          ],
+          [
+            "Tài",
+            "105 / 216",
+            "48,61%"
+          ],
+          [
+            "Xỉu",
+            "105 / 216",
+            "48,61%"
+          ],
+          [
+            "Bộ ba đồng nhất",
+            "6 / 216",
+            "2,78%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Đây là giá trị lý thuyết theo quy tắc Sic Bo phổ biến, không phải số liệu chung của mọi nền tảng.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Đây là giá trị lý thuyết theo quy tắc Sic Bo phổ biến, không phải số liệu chung của mọi nền tảng.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Cách tính xác suất ra Tài và ra Xỉu",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Cách tính xác suất ra Tài và ra Xỉu",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Xỉu gồm các tổng điểm từ 4 đến 10. Cộng số cách của từng tổng: 3 + 6 + 10 + 15 + 21 + 25 + 27 = 107 kết quả. Hai bộ ba 2-2-2 và 3-3-3 nằm trong khoảng này nhưng bị loại, nên còn 105.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xỉu gồm các tổng điểm từ 4 đến 10. Cộng số cách của từng tổng: 3 + 6 + 10 + 15 + 21 + 25 + 27 = 107 kết quả. Hai bộ ba 2-2-2 và 3-3-3 nằm trong khoảng này nhưng bị loại, nên còn 105.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Tài gồm các tổng từ 11 đến 17 và cũng có 107 kết quả. Sau khi loại 4-4-4 và 5-5-5, còn 105. Như vậy, xác suất của mỗi cửa là 105 ÷ 216 ≈ 48,61%.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Tài gồm các tổng từ 11 đến 17 và cũng có 107 kết quả. Sau khi loại 4-4-4 và 5-5-5, còn 105. Như vậy, xác suất của mỗi cửa là 105 ÷ 216 ≈ 48,61%.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Bộ ba đồng nhất làm lệch con số 50% thế nào?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Bộ ba đồng nhất làm lệch con số 50% thế nào?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Có sáu bộ ba, từ 1-1-1 đến 6-6-6. Xác suất của chúng là 6 ÷ 216 ≈ 2,78%, tức 1/36. Hãy cộng lại: 105 + 105 + 6 = 216. Vì bộ ba không thuộc cửa nào, hai cửa cộng lại chỉ được 97,22%, chứ không đủ 100%.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Có sáu bộ ba, từ 1-1-1 đến 6-6-6. Xác suất của chúng là 6 ÷ 216 ≈ 2,78%, tức 1/36. Hãy cộng lại: 105 + 105 + 6 = 216. Vì bộ ba không thuộc cửa nào, hai cửa cộng lại chỉ được 97,22%, chứ không đủ 100%.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Lấy ví dụ 3-3-3. Tổng là 9, nhìn qua tưởng thuộc Xỉu, nhưng theo luật này nó bị loại khỏi cửa Xỉu. Vì vậy, xác suất một lượt không thuộc cửa Tài là 111/216 ≈ 51,39%, gồm 105 kết quả Xỉu và 6 bộ ba. Con số ấy không phải 50%.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Lấy ví dụ 3-3-3. Tổng là 9, nhìn qua tưởng thuộc Xỉu, nhưng theo luật này nó bị loại khỏi cửa Xỉu. Vì vậy, xác suất một lượt không thuộc cửa Tài là 111/216 ≈ 51,39%, gồm 105 kết quả Xỉu và 6 bộ ba. Con số ấy không phải 50%.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Chia lại phạm vi điểm thì xác suất thay đổi ra sao?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Chia lại phạm vi điểm thì xác suất thay đổi ra sao?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Ba mô hình dưới đây khác nhau ở cả phạm vi điểm lẫn cách tính bộ ba. Đừng xem đó chỉ là chuyện đổi một quy tắc.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Ba mô hình dưới đây khác nhau ở cả phạm vi điểm lẫn cách tính bộ ba. Đừng xem đó chỉ là chuyện đổi một quy tắc.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Mô hình",
+            "Phạm vi điểm",
+            "Bộ ba",
+            "Mỗi cửa"
+          ],
+          [
+            "A (phổ biến)",
+            "Xỉu 4–10 / Tài 11–17",
+            "Loại khỏi cả hai cửa",
+            "105/216 = 48,61%"
+          ],
+          [
+            "B",
+            "Xỉu 4–10 / Tài 11–17",
+            "Tính theo tổng điểm",
+            "107/216 = 49,54%"
+          ],
+          [
+            "C",
+            "Xỉu 3–10 / Tài 11–18",
+            "Tính hết theo tổng điểm",
+            "108/216 = 50,00%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Ở mô hình B, hai kết quả 1-1-1 và 6-6-6 có tổng 3 và 18, nằm ngoài cả hai khoảng 4–10 và 11–17 nên không thuộc cửa nào (107 + 107 + 2 = 216). Còn mô hình C chia lại toàn bộ phạm vi điểm. Đây chỉ là phép so sánh toán học, không có nghĩa nền tảng nào đang dùng mô hình nào.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Ở mô hình B, hai kết quả 1-1-1 và 6-6-6 có tổng 3 và 18, nằm ngoài cả hai khoảng 4–10 và 11–17 nên không thuộc cửa nào (107 + 107 + 2 = 216). Còn mô hình C chia lại toàn bộ phạm vi điểm. Đây chỉ là phép so sánh toán học, không có nghĩa nền tảng nào đang dùng mô hình nào.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Mẹo kiểm tra nhanh: Gặp một tỷ lệ được công bố, bạn thử cộng 105 + 105 + 6 xem có ra 216 không. Nếu không khớp, hãy xem họ xử lý bộ ba thế nào. Con số đẹp chưa chắc đã là con số đúng.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Mẹo kiểm tra nhanh:",
+            "href": ""
+          },
+          {
+            "text": " Gặp một tỷ lệ được công bố, bạn thử cộng 105 + 105 + 6 xem có ra 216 không. Nếu không khớp, hãy xem họ xử lý bộ ba thế nào. Con số đẹp chưa chắc đã là con số đúng.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Xác Suất Tổng Điểm Xúc Xắc Từ 3 Đến 18 Khác Nhau Thế Nào?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác Suất Tổng Điểm Xúc Xắc Từ 3 Đến 18 Khác Nhau Thế Nào?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Phần này nhìn từng tổng điểm riêng lẻ, dựa trên 216 tổ hợp trong bảng xác suất Sic Bo của Wizard of Odds. Lưu ý: bảng dưới là xác suất của từng tổng điểm, không phải xác suất thắng của Tài hay Xỉu.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Phần này nhìn từng tổng điểm riêng lẻ, dựa trên 216 tổ hợp trong",
+            "href": ""
+          },
+          {
+            "text": " ",
+            "href": "https://wizardofodds.com/games/sic-bo/appendix/1/"
+          },
+          {
+            "text": "bảng xác suất Sic Bo của Wizard of Odds",
+            "href": "https://wizardofodds.com/games/sic-bo/appendix/1/"
+          },
+          {
+            "text": ". Lưu ý: bảng dưới là xác suất của từng tổng điểm, không phải xác suất thắng của Tài hay Xỉu.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Tổng điểm",
+            "Số cách",
+            "Xác suất"
+          ],
+          [
+            "3",
+            "1",
+            "0,46%"
+          ],
+          [
+            "4",
+            "3",
+            "1,39%"
+          ],
+          [
+            "5",
+            "6",
+            "2,78%"
+          ],
+          [
+            "6",
+            "10",
+            "4,63%"
+          ],
+          [
+            "7",
+            "15",
+            "6,94%"
+          ],
+          [
+            "8",
+            "21",
+            "9,72%"
+          ],
+          [
+            "9",
+            "25",
+            "11,57%"
+          ],
+          [
+            "10",
+            "27",
+            "12,50%"
+          ],
+          [
+            "11",
+            "27",
+            "12,50%"
+          ],
+          [
+            "12",
+            "25",
+            "11,57%"
+          ],
+          [
+            "13",
+            "21",
+            "9,72%"
+          ],
+          [
+            "14",
+            "15",
+            "6,94%"
+          ],
+          [
+            "15",
+            "10",
+            "4,63%"
+          ],
+          [
+            "16",
+            "6",
+            "2,78%"
+          ],
+          [
+            "17",
+            "3",
+            "1,39%"
+          ],
+          [
+            "18",
+            "1",
+            "0,46%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Vì sao tổng điểm 10 và 11 dễ ra nhất?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Vì sao tổng điểm 10 và 11 dễ ra nhất?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Mỗi tổng có 27 cách tạo thành, nhiều nhất trong 16 tổng, tương đương 12,50%. Các tổ hợp như 3-3-4, 2-4-4 hay 1-3-6 đều cho tổng 10. Với ba viên xúc xắc, những tổng nằm gần giữa có nhiều cách tạo thành hơn các tổng ở hai đầu.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Mỗi tổng có 27 cách tạo thành, nhiều nhất trong 16 tổng, tương đương 12,50%. Các tổ hợp như 3-3-4, 2-4-4 hay 1-3-6 đều cho tổng 10. Với ba viên xúc xắc, những tổng nằm gần giữa có nhiều cách tạo thành hơn các tổng ở hai đầu.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Vì sao tổng điểm 3 và 18 hiếm nhất?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Vì sao tổng điểm 3 và 18 hiếm nhất?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Tổng 3 chỉ có một cách là 1-1-1, tổng 18 chỉ có 6-6-6. Mỗi tổng chiếm 1/216, khoảng 0,46%.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Tổng 3 chỉ có một cách là 1-1-1, tổng 18 chỉ có 6-6-6. Mỗi tổng chiếm 1/216, khoảng 0,46%.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Đừng nhầm hai loại xác suất: Đọc xong bảng này, rất dễ lấy 12,50% làm xác suất của Xỉu. Thật ra đó chỉ là xác suất của tổng 10. Xỉu là cả một nhóm điểm, nên phải cộng các tổng lại, rồi trừ đi bộ ba như ở phần trước.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Đừng nhầm hai loại xác suất:",
+            "href": ""
+          },
+          {
+            "text": " Đọc xong bảng này, rất dễ lấy 12,50% làm xác suất của Xỉu. Thật ra đó chỉ là xác suất của tổng 10. Xỉu là cả một nhóm điểm, nên phải cộng các tổng lại, rồi trừ đi bộ ba như ở phần trước.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Những Hiểu Lầm Hay Gặp Về Xác Suất Ra Tài, Ra Xỉu",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Những Hiểu Lầm Hay Gặp Về Xác Suất Ra Tài, Ra Xỉu",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Ra Tài nhiều lần liên tiếp, lượt sau có dễ ra Xỉu hơn không?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Ra Tài nhiều lần liên tiếp, lượt sau có dễ ra Xỉu hơn không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Ra Tài 5 lần liền có xác suất khoảng 0,4861⁵ ≈ 2,7%. Nghe hiếm thật, nhưng đó là xác suất tính trước khi tung cả chuỗi.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Ra Tài 5 lần liền có xác suất khoảng 0,4861⁵ ≈ 2,7%. Nghe hiếm thật, nhưng đó là xác suất tính trước khi tung cả chuỗi.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Khi 5 lần Tài đã xảy ra, lượt thứ sáu vẫn chỉ có khoảng 48,61% cho mỗi cửa. Theo định nghĩa về biến cố độc lập trên Wolfram MathWorld, kết quả lượt trước không làm đổi xác suất lượt sau.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Khi 5 lần Tài đã xảy ra, lượt thứ sáu vẫn chỉ có khoảng 48,61% cho mỗi cửa. Theo định nghĩa về",
+            "href": ""
+          },
+          {
+            "text": " ",
+            "href": "https://mathworld.wolfram.com/IndependentEvents.html"
+          },
+          {
+            "text": "biến cố độc lập trên Wolfram MathWorld",
+            "href": "https://mathworld.wolfram.com/IndependentEvents.html"
+          },
+          {
+            "text": ", kết quả lượt trước không làm đổi xác suất lượt sau.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Giả sử bảng lịch sử ghi Tài sáu lượt liên tiếp, và có người tin rằng “sắp đến lượt Xỉu” nên dựa vào đó để chọn cửa. Cách nghĩ này không có cơ sở toán học, vì chuỗi cũ không làm đổi xác suất của lượt kế tiếp. Đó chính là “ngụy biện của con bạc”.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Giả sử bảng lịch sử ghi Tài sáu lượt liên tiếp, và có người tin rằng “sắp đến lượt Xỉu” nên dựa vào đó để chọn cửa. Cách nghĩ này không có cơ sở toán học, vì chuỗi cũ không làm đổi xác suất của lượt kế tiếp. Đó chính là “ngụy biện của con bạc”.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Lịch sử kết quả có cho biết lượt sau không?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Lịch sử kết quả có cho biết lượt sau không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Lịch sử chỉ ghi lại việc đã xảy ra. Nó hữu ích để xem lại, chứ không giúp suy ra tương lai. Mẫu ngắn có thể lệch khá xa lý thuyết, nhưng sự lệch ấy không phải là tín hiệu.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Lịch sử chỉ ghi lại việc đã xảy ra. Nó hữu ích để xem lại, chứ không giúp suy ra tương lai. Mẫu ngắn có thể lệch khá xa lý thuyết, nhưng sự lệch ấy không phải là tín hiệu.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Công cụ dự đoán có đổi được xác suất không?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Công cụ dự đoán có đổi được xác suất không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Không. Trong mô hình của bài này, công cụ dự đoán không làm thay đổi xác suất lý thuyết của một lượt tung, vì ba viên xúc xắc vẫn tạo ra 216 kết quả với cơ hội như nhau. Vì vậy, lời hứa “soi cầu chính xác” không có cơ sở toán học.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Không. Trong mô hình của bài này, công cụ dự đoán không làm thay đổi xác suất lý thuyết của một lượt tung, vì ba viên xúc xắc vẫn tạo ra 216 kết quả với cơ hội như nhau. Vì vậy, lời hứa “soi cầu chính xác” không có cơ sở toán học.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Xóc Đĩa thì khác. Nếu các lượt chơi được vận hành độc lập, kết quả trước cũng không đổi xác suất của lượt sau. Tuy nhiên, cơ chế tạo kết quả không giống Tài Xỉu, nên xác suất phải tính theo luật riêng của trò này.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xóc Đĩa",
+            "href": "/game-kuwin"
+          },
+          {
+            "text": " thì khác. Nếu các lượt chơi được vận hành độc lập, kết quả trước cũng không đổi xác suất của lượt sau. Tuy nhiên, cơ chế tạo kết quả không giống Tài Xỉu, nên xác suất phải tính theo luật riêng của trò này.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Góc nhìn toán học: Có thể nhớ một nguyên tắc đơn giản: xúc xắc không có trí nhớ. Mỗi lượt tung là một phép thử mới, nên chuỗi cũ không làm lệch lượt sau. Hiểu điều này, bạn sẽ bớt bị cuốn theo cảm giác “sắp đến lượt”.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Góc nhìn toán học",
+            "href": ""
+          },
+          {
+            "text": ": Có thể nhớ một nguyên tắc đơn giản: xúc xắc không có trí nhớ. Mỗi lượt tung là một phép thử mới, nên chuỗi cũ không làm lệch lượt sau. Hiểu điều này, bạn sẽ bớt bị cuốn theo cảm giác “sắp đến lượt”.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Xác Suất, Tỷ Lệ Trả Thưởng Và RTP: Đọc Con Số Trên Nền Tảng Thế Nào?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác Suất, Tỷ Lệ Trả Thưởng Và RTP: Đọc Con Số Trên Nền Tảng Thế Nào?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Xác suất thắng, tỷ lệ trả thưởng và RTP khác nhau ra sao?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác suất thắng, tỷ lệ trả thưởng và RTP khác nhau ra sao?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Xác suất thắng cho biết khả năng một kết quả xảy ra. Tỷ lệ trả thưởng cho biết người chơi nhận được bao nhiêu khi thắng, theo luật của từng phiên bản. RTP là tỷ lệ hoàn trả lý thuyết, tính từ cả hai yếu tố trên. Vì vậy, 48,61% không phải là RTP.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác suất thắng cho biết khả năng một kết quả xảy ra. Tỷ lệ trả thưởng cho biết người chơi nhận được bao nhiêu khi thắng, theo luật của từng phiên bản. RTP là tỷ lệ hoàn trả lý thuyết, tính từ cả hai yếu tố trên. Vì vậy, 48,61% không phải là RTP.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Giả sử trả thưởng 1:1, nghĩa là thắng thì lãi ròng 1 đơn vị và nhận lại tiền cược. Trong mô hình minh họa này, bộ ba đồng nhất được tính là thua ở cả hai cửa.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Giả sử trả thưởng 1:1, nghĩa là thắng thì lãi ròng 1 đơn vị và nhận lại tiền cược. Trong mô hình minh họa này, bộ ba đồng nhất được tính là thua ở cả hai cửa.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Giá trị kỳ vọng khi đó là (105 − 111) ÷ 216 ≈ −2,78% trên mỗi đơn vị. RTP là (105 × 2) ÷ 216 ≈ 97,22%, trong đó số 2 là tiền cược cộng lãi ròng. Đây chỉ là con số minh họa, không phải dữ liệu của nền tảng nào, cũng không phải lời khuyên đặt cược.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Giá trị kỳ vọng khi đó là (105 − 111) ÷ 216 ≈ −2,78% trên mỗi đơn vị. RTP là (105 × 2) ÷ 216 ≈ 97,22%, trong đó số 2 là tiền cược cộng lãi ròng. Đây chỉ là con số minh họa, không phải dữ liệu của nền tảng nào, cũng không phải lời khuyên đặt cược.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Ba điều nên kiểm tra khi đọc tỷ lệ tài xỉu",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Ba điều nên kiểm tra khi đọc tỷ lệ tài xỉu",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Khi thấy một tỷ lệ được quảng cáo, bạn có thể tự hỏi ba câu:",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Khi thấy một tỷ lệ được quảng cáo, bạn có thể tự hỏi ba câu:",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Bộ ba đồng nhất được xử lý thế nào?",
+        "num_id": "1",
+        "num_format": "bullet",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Bộ ba đồng nhất được xử lý thế nào?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Bảng trả thưởng có được công bố rõ ràng không?",
+        "num_id": "1",
+        "num_format": "bullet",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Bảng trả thưởng có được công bố rõ ràng không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Tỷ lệ quảng cáo có đối chiếu được với 216 kết quả không?",
+        "num_id": "1",
+        "num_format": "bullet",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Tỷ lệ quảng cáo có đối chiếu được với 216 kết quả không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Bạn có thể xem thêm cách chúng tôi đánh giá và so sánh nền tảng game bài ở chuyên mục TOP GAME BÀI. Xác suất giúp hiểu cơ chế, nhưng không đủ để chứng minh một nền tảng công bằng.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Bạn có thể xem thêm",
+            "href": ""
+          },
+          {
+            "text": " ",
+            "href": "/game-kuwin"
+          },
+          {
+            "text": "cách chúng tôi đánh giá và so sánh nền tảng game bài",
+            "href": "/game-kuwin"
+          },
+          {
+            "text": " ở chuyên mục TOP GAME BÀI. Xác suất giúp hiểu cơ chế, nhưng không đủ để chứng minh một nền tảng công bằng.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Câu Hỏi Thường Gặp Về Xác Suất Tài Xỉu",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Câu Hỏi Thường Gặp Về Xác Suất Tài Xỉu",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Xác suất tài xỉu là bao nhiêu?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác suất tài xỉu là bao nhiêu?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Theo quy tắc phổ biến, mỗi cửa khoảng 48,61%, còn bộ ba đồng nhất chiếm 2,78%. Hai cửa cộng lại là 97,22%, phần còn lại thuộc về bộ ba.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Theo quy tắc phổ biến, mỗi cửa khoảng 48,61%, còn bộ ba đồng nhất chiếm 2,78%. Hai cửa cộng lại là 97,22%, phần còn lại thuộc về bộ ba.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Vì sao có nơi ghi tỷ lệ 50%?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Vì sao có nơi ghi tỷ lệ 50%?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Có thể họ chia phạm vi điểm khác hoặc tính bộ ba theo cách khác. Chẳng hạn, chia thành 3–10 và 11–18 thì mỗi cửa đúng 50%. Vì vậy, hãy đọc kỹ luật trước khi so sánh các con số.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Có thể họ chia phạm vi điểm khác hoặc tính bộ ba theo cách khác. Chẳng hạn, chia thành 3–10 và 11–18 thì mỗi cửa đúng 50%. Vì vậy, hãy đọc kỹ luật trước khi so sánh các con số.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Tổng điểm nào dễ ra nhất?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Tổng điểm nào dễ ra nhất?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Tổng 10 và 11, mỗi tổng có 27/216 cách, khoảng 12,50%. Đây là xác suất của từng tổng điểm, không phải của cả cửa Tài hay Xỉu.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Tổng 10 và 11, mỗi tổng có 27/216 cách, khoảng 12,50%. Đây là xác suất của từng tổng điểm, không phải của cả cửa Tài hay Xỉu.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Soi cầu có làm tăng xác suất thắng không?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Soi cầu có làm tăng xác suất thắng không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Không. Lịch sử kết quả chỉ ghi lại việc đã xảy ra, nên không đổi được xác suất của lượt tiếp theo. Nếu các lượt tung độc lập, mỗi lượt đều bắt đầu từ cùng một mô hình.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Không. Lịch sử kết quả chỉ ghi lại việc đã xảy ra, nên không đổi được xác suất của lượt tiếp theo. Nếu các lượt tung độc lập, mỗi lượt đều bắt đầu từ cùng một mô hình.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Xóc Đĩa có dùng chung bảng xác suất này không?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xóc Đĩa có dùng chung bảng xác suất này không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Không. Hai trò chơi có cơ chế khác nhau, nên cần xem luật riêng của từng trò. Bảng 216 kết quả ở trên chỉ áp dụng cho mô hình ba viên xúc xắc.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Không. Hai trò chơi có cơ chế khác nhau, nên cần xem luật riêng của từng trò. Bảng 216 kết quả ở trên chỉ áp dụng cho mô hình ba viên xúc xắc.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Xác suất có phải tiêu chí duy nhất để đánh giá một nền tảng không?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác suất có phải tiêu chí duy nhất để đánh giá một nền tảng không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Không. Bạn còn cần xem luật chơi, điều kiện trả thưởng, điều khoản sử dụng và thông tin đơn vị vận hành. Xác suất giúp hiểu cơ chế, nhưng không đủ để chứng minh một nền tảng công bằng.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Không. Bạn còn cần xem luật chơi, điều kiện trả thưởng, điều khoản sử dụng và thông tin đơn vị vận hành. Xác suất giúp hiểu cơ chế, nhưng không đủ để chứng minh một nền tảng công bằng.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Kết Luận",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Kết Luận",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Xác suất đến từ luật chơi và số tổ hợp. Hiểu nó để đọc thông tin tỉnh táo hơn, chứ không phải để đoán kết quả. Những hoạt động liên quan đến tiền thật còn chịu sự điều chỉnh của pháp luật và tiềm ẩn rủi ro tài chính. Nếu thấy khó kiểm soát bản thân, hãy dừng lại.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác suất đến từ luật chơi và số tổ hợp. Hiểu nó để đọc thông tin tỉnh táo hơn, chứ không phải để đoán kết quả. Những hoạt động liên quan đến tiền thật còn chịu sự điều chỉnh của pháp luật và tiềm ẩn rủi ro tài chính. Nếu thấy khó kiểm soát bản thân, hãy dừng lại.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Muốn tìm hiểu cơ chế của những trò chơi khác, bạn có thể xem chuyên mục Game Bài Đổi Thưởng.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Muốn tìm hiểu cơ chế của những trò chơi khác, bạn có thể xem chuyên mục",
+            "href": ""
+          },
+          {
+            "text": " ",
+            "href": "/game-kuwin"
+          },
+          {
+            "text": "Game Bài Đổi Thưởng",
+            "href": "/game-kuwin"
+          },
+          {
+            "text": ".",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Phương pháp tính và nguồn tham khảo: Bài viết dùng mô hình ba xúc xắc công bằng, mỗi viên sáu mặt với cơ hội như nhau, tạo ra 216 kết quả có thứ tự. Quy tắc áp dụng là Tài 11–17, Xỉu 4–10, bộ ba bị loại khỏi cả hai cửa. Nguồn tham khảo gồm Wizard of Odds (phân bố xác suất) và Wolfram MathWorld (biến cố độc lập).",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Phương pháp tính và nguồn tham khảo:",
+            "href": ""
+          },
+          {
+            "text": " Bài viết dùng mô hình ba xúc xắc công bằng, mỗi viên sáu mặt với cơ hội như nhau, tạo ra 216 kết quả có thứ tự. Quy tắc áp dụng là Tài 11–17, Xỉu 4–10, bộ ba bị loại khỏi cả hai cửa. Nguồn tham khảo gồm Wizard of Odds (phân bố xác suất) và Wolfram MathWorld (biến cố độc lập).",
+            "href": ""
+          }
+        ]
+      }
+    ]
+  },
+  "blog.html": {
+    "source": "xac-suat-tai-xiu.docx",
+    "title": "Xác Suất Tài Xỉu Bao Nhiêu? Vì Sao 48,61% Mà Không Phải 50%",
+    "description": "Xác suất tài xỉu được tính từ 216 kết quả của ba xúc xắc: công thức 105/216, vai trò của bộ ba đồng nhất và bảng tổng điểm 3–18. Đọc để tự kiểm tra con số.",
+    "images": [
+      {
+        "filename": "xac-suat-tai-xiu-216-ket-qua.svg",
+        "alt": "Minh họa xác suất tài xỉu từ 216 kết quả của ba xúc xắc",
+        "title": "Bảng xác suất tài xỉu theo 216 kết quả của ba viên xúc xắc",
+        "subject": "Xác suất tài xỉu: sơ đồ 216 kết quả của ba viên xúc xắc",
+        "placement": "引言"
+      },
+      {
+        "filename": "xac-suat-tai-xiu-tong-diem-3-18.svg",
+        "alt": "Biểu đồ cột xác suất tài xỉu, cao nhất ở tổng điểm 10 và 11",
+        "title": "Xác suất tài xỉu: tổng điểm 10 và 11 xuất hiện nhiều nhất",
+        "subject": "Biểu đồ xác suất tài xỉu theo tổng điểm xúc xắc từ 3 đến 18",
+        "placement": "Xác Suất Tổng Điểm Xúc Xắc Từ 3 Đến 18 Khác Nhau Thế Nào?"
+      },
+      {
+        "filename": "xac-suat-tai-xiu-48-61-phan-tram.svg",
+        "alt": "Bảng xác suất tài xỉu: Tài 48,61%, Xỉu 48,61%, bộ ba 2,78%",
+        "title": "Xác suất tài xỉu: 48,61% vì bộ ba đồng nhất chiếm 2,78%",
+        "subject": "Bảng so sánh xác suất tài xỉu 48,61% và 50% theo ba mô hình",
+        "placement": "Xác Suất, Tỷ Lệ Trả Thưởng Và RTP: Đọc Con Số Trên Nền Tảng Thế Nào?"
+      }
+    ],
+    "body": [
+      {
+        "type": "p",
+        "level": 1,
+        "text": "Xác Suất Tài Xỉu – Cách Tính Từ 216 Kết Quả Của Ba Viên Xúc Xắc",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác Suất Tài Xỉu – Cách Tính Từ 216 Kết Quả Của Ba Viên Xúc Xắc",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Bạn đang xem bảng kết quả Tài Xỉu và thấy Tài ra liền năm lượt. Trong đầu bật ra ngay một câu hỏi: lượt sau chắc phải là Xỉu rồi nhỉ? Hoặc một thắc mắc khác: hai cửa trông cân như vậy, sao con số công bố lại không phải 50%?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Bạn đang xem bảng kết quả Tài Xỉu và thấy Tài ra liền năm lượt. Trong đầu bật ra ngay một câu hỏi: lượt sau chắc phải là Xỉu rồi nhỉ? Hoặc một thắc mắc khác: hai cửa trông cân như vậy, sao con số công bố lại không phải 50%?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Trong bài về Tài Xỉu Đổi Thưởng, chúng tôi có nhắc đến con số 48,61%. Bài này giải thích nó bằng toán, không bằng mẹo. Ta sẽ đi từ 216 kết quả của ba xúc xắc đến xác suất tài xỉu, rồi xem con số ấy nói được gì và không nói được gì.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Trong bài về",
+            "href": ""
+          },
+          {
+            "text": " ",
+            "href": "/tai-xiu"
+          },
+          {
+            "text": "Tài Xỉu Đổi Thưởng",
+            "href": "/tai-xiu"
+          },
+          {
+            "text": ", chúng tôi có nhắc đến con số 48,61%. Bài này giải thích nó bằng toán, không bằng mẹo. Ta sẽ đi từ 216 kết quả của ba xúc xắc đến xác suất tài xỉu, rồi xem con số ấy nói được gì và không nói được gì.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Xác Suất 3 Xúc Xắc: Giả Định Và Vì Sao Có Đúng 216 Kết Quả?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác Suất 3 Xúc Xắc: Giả Định Và Vì Sao Có Đúng 216 Kết Quả?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Mô hình ba xúc xắc cần những điều kiện nào?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Mô hình ba xúc xắc cần những điều kiện nào?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Mô hình giả định ba viên xúc xắc công bằng, mỗi viên có sáu mặt và các mặt có cơ hội như nhau. Không viên nào bị lệch, không mặt nào “nặng” hơn.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Mô hình giả định ba viên xúc xắc công bằng, mỗi viên có sáu mặt và các mặt có cơ hội như nhau. Không viên nào bị lệch, không mặt nào “nặng” hơn.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Cần phân biệt hai kiểu độc lập. Trong cùng một lượt tung, kết quả của viên này không ảnh hưởng đến hai viên còn lại. Giữa các lượt tung, kết quả lượt trước cũng không tác động đến lượt sau.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Cần phân biệt hai kiểu độc lập. Trong cùng một lượt tung, kết quả của viên này không ảnh hưởng đến hai viên còn lại. Giữa các lượt tung, kết quả lượt trước cũng không tác động đến lượt sau.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Tất cả đều là xác suất lý thuyết, nên chưa chắc trùng với tần suất thực tế ở một nền tảng cụ thể. Luật chơi khác đi thì con số cũng khác theo.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Tất cả đều là xác suất lý thuyết, nên chưa chắc trùng với tần suất thực tế ở một nền tảng cụ thể. Luật chơi khác đi thì con số cũng khác theo.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "216 kết quả đến từ đâu?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "216 kết quả đến từ đâu?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Mỗi viên có 6 khả năng, nên ba viên cho 6 × 6 × 6 = 216 kết quả. Đây là kết quả có thứ tự. Chẳng hạn 1-2-3 và 3-2-1 cùng tổng 6, nhưng vẫn là hai kết quả khác nhau.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Mỗi viên có 6 khả năng, nên ba viên cho 6 × 6 × 6 = 216 kết quả. Đây là kết quả có thứ tự. Chẳng hạn 1-2-3 và 3-2-1 cùng tổng 6, nhưng vẫn là hai kết quả khác nhau.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Đừng hiểu nhầm 216 là số tổng điểm. Tổng điểm chỉ chạy từ 3 đến 18. Còn 216 là số cách để tạo ra các tổng điểm đó.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Đừng hiểu nhầm 216 là số tổng điểm. Tổng điểm chỉ chạy từ 3 đến 18. Còn 216 là số cách để tạo ra các tổng điểm đó.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Công thức rất gọn: xác suất = số kết quả thỏa điều kiện ÷ 216. Bạn có thể tự kiểm tra mọi con số trong bài bằng công thức này.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Công thức rất gọn: xác suất = số kết quả thỏa điều kiện ÷ 216. Bạn có thể tự kiểm tra mọi con số trong bài bằng công thức này.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Chẳng hạn, tung 100 lượt mà Tài xuất hiện 55 lần vẫn là chuyện có thể xảy ra. Với mẫu ngắn, tần suất thường lệch khỏi lý thuyết. Xác suất của mỗi lượt thì không vì thế mà đổi.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Chẳng hạn, tung 100 lượt mà Tài xuất hiện 55 lần vẫn là chuyện có thể xảy ra. Với mẫu ngắn, tần suất thường lệch khỏi lý thuyết. Xác suất của mỗi lượt thì không vì thế mà đổi.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Xác Suất Tài Xỉu Là Bao Nhiêu? Vì Sao Không Phải 50%?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác Suất Tài Xỉu Là Bao Nhiêu? Vì Sao Không Phải 50%?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Đáp án trước, giải thích sau. Bảng dưới đây là con số bạn đang tìm.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Đáp án trước, giải thích sau. Bảng dưới đây là con số bạn đang tìm.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Cửa",
+            "Số kết quả",
+            "Xác suất lý thuyết"
+          ],
+          [
+            "Tài",
+            "105 / 216",
+            "48,61%"
+          ],
+          [
+            "Xỉu",
+            "105 / 216",
+            "48,61%"
+          ],
+          [
+            "Bộ ba đồng nhất",
+            "6 / 216",
+            "2,78%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Đây là giá trị lý thuyết theo quy tắc Sic Bo phổ biến, không phải số liệu chung của mọi nền tảng.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Đây là giá trị lý thuyết theo quy tắc Sic Bo phổ biến, không phải số liệu chung của mọi nền tảng.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Cách tính xác suất ra Tài và ra Xỉu",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Cách tính xác suất ra Tài và ra Xỉu",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Xỉu gồm các tổng điểm từ 4 đến 10. Cộng số cách của từng tổng: 3 + 6 + 10 + 15 + 21 + 25 + 27 = 107 kết quả. Hai bộ ba 2-2-2 và 3-3-3 nằm trong khoảng này nhưng bị loại, nên còn 105.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xỉu gồm các tổng điểm từ 4 đến 10. Cộng số cách của từng tổng: 3 + 6 + 10 + 15 + 21 + 25 + 27 = 107 kết quả. Hai bộ ba 2-2-2 và 3-3-3 nằm trong khoảng này nhưng bị loại, nên còn 105.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Tài gồm các tổng từ 11 đến 17 và cũng có 107 kết quả. Sau khi loại 4-4-4 và 5-5-5, còn 105. Như vậy, xác suất của mỗi cửa là 105 ÷ 216 ≈ 48,61%.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Tài gồm các tổng từ 11 đến 17 và cũng có 107 kết quả. Sau khi loại 4-4-4 và 5-5-5, còn 105. Như vậy, xác suất của mỗi cửa là 105 ÷ 216 ≈ 48,61%.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Bộ ba đồng nhất làm lệch con số 50% thế nào?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Bộ ba đồng nhất làm lệch con số 50% thế nào?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Có sáu bộ ba, từ 1-1-1 đến 6-6-6. Xác suất của chúng là 6 ÷ 216 ≈ 2,78%, tức 1/36. Hãy cộng lại: 105 + 105 + 6 = 216. Vì bộ ba không thuộc cửa nào, hai cửa cộng lại chỉ được 97,22%, chứ không đủ 100%.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Có sáu bộ ba, từ 1-1-1 đến 6-6-6. Xác suất của chúng là 6 ÷ 216 ≈ 2,78%, tức 1/36. Hãy cộng lại: 105 + 105 + 6 = 216. Vì bộ ba không thuộc cửa nào, hai cửa cộng lại chỉ được 97,22%, chứ không đủ 100%.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Lấy ví dụ 3-3-3. Tổng là 9, nhìn qua tưởng thuộc Xỉu, nhưng theo luật này nó bị loại khỏi cửa Xỉu. Vì vậy, xác suất một lượt không thuộc cửa Tài là 111/216 ≈ 51,39%, gồm 105 kết quả Xỉu và 6 bộ ba. Con số ấy không phải 50%.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Lấy ví dụ 3-3-3. Tổng là 9, nhìn qua tưởng thuộc Xỉu, nhưng theo luật này nó bị loại khỏi cửa Xỉu. Vì vậy, xác suất một lượt không thuộc cửa Tài là 111/216 ≈ 51,39%, gồm 105 kết quả Xỉu và 6 bộ ba. Con số ấy không phải 50%.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Chia lại phạm vi điểm thì xác suất thay đổi ra sao?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Chia lại phạm vi điểm thì xác suất thay đổi ra sao?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Ba mô hình dưới đây khác nhau ở cả phạm vi điểm lẫn cách tính bộ ba. Đừng xem đó chỉ là chuyện đổi một quy tắc.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Ba mô hình dưới đây khác nhau ở cả phạm vi điểm lẫn cách tính bộ ba. Đừng xem đó chỉ là chuyện đổi một quy tắc.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Mô hình",
+            "Phạm vi điểm",
+            "Bộ ba",
+            "Mỗi cửa"
+          ],
+          [
+            "A (phổ biến)",
+            "Xỉu 4–10 / Tài 11–17",
+            "Loại khỏi cả hai cửa",
+            "105/216 = 48,61%"
+          ],
+          [
+            "B",
+            "Xỉu 4–10 / Tài 11–17",
+            "Tính theo tổng điểm",
+            "107/216 = 49,54%"
+          ],
+          [
+            "C",
+            "Xỉu 3–10 / Tài 11–18",
+            "Tính hết theo tổng điểm",
+            "108/216 = 50,00%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Ở mô hình B, hai kết quả 1-1-1 và 6-6-6 có tổng 3 và 18, nằm ngoài cả hai khoảng 4–10 và 11–17 nên không thuộc cửa nào (107 + 107 + 2 = 216). Còn mô hình C chia lại toàn bộ phạm vi điểm. Đây chỉ là phép so sánh toán học, không có nghĩa nền tảng nào đang dùng mô hình nào.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Ở mô hình B, hai kết quả 1-1-1 và 6-6-6 có tổng 3 và 18, nằm ngoài cả hai khoảng 4–10 và 11–17 nên không thuộc cửa nào (107 + 107 + 2 = 216). Còn mô hình C chia lại toàn bộ phạm vi điểm. Đây chỉ là phép so sánh toán học, không có nghĩa nền tảng nào đang dùng mô hình nào.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Mẹo kiểm tra nhanh: Gặp một tỷ lệ được công bố, bạn thử cộng 105 + 105 + 6 xem có ra 216 không. Nếu không khớp, hãy xem họ xử lý bộ ba thế nào. Con số đẹp chưa chắc đã là con số đúng.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Mẹo kiểm tra nhanh:",
+            "href": ""
+          },
+          {
+            "text": " Gặp một tỷ lệ được công bố, bạn thử cộng 105 + 105 + 6 xem có ra 216 không. Nếu không khớp, hãy xem họ xử lý bộ ba thế nào. Con số đẹp chưa chắc đã là con số đúng.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Xác Suất Tổng Điểm Xúc Xắc Từ 3 Đến 18 Khác Nhau Thế Nào?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác Suất Tổng Điểm Xúc Xắc Từ 3 Đến 18 Khác Nhau Thế Nào?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Phần này nhìn từng tổng điểm riêng lẻ, dựa trên 216 tổ hợp trong bảng xác suất Sic Bo của Wizard of Odds. Lưu ý: bảng dưới là xác suất của từng tổng điểm, không phải xác suất thắng của Tài hay Xỉu.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Phần này nhìn từng tổng điểm riêng lẻ, dựa trên 216 tổ hợp trong",
+            "href": ""
+          },
+          {
+            "text": " ",
+            "href": "https://wizardofodds.com/games/sic-bo/appendix/1/"
+          },
+          {
+            "text": "bảng xác suất Sic Bo của Wizard of Odds",
+            "href": "https://wizardofodds.com/games/sic-bo/appendix/1/"
+          },
+          {
+            "text": ". Lưu ý: bảng dưới là xác suất của từng tổng điểm, không phải xác suất thắng của Tài hay Xỉu.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Tổng điểm",
+            "Số cách",
+            "Xác suất"
+          ],
+          [
+            "3",
+            "1",
+            "0,46%"
+          ],
+          [
+            "4",
+            "3",
+            "1,39%"
+          ],
+          [
+            "5",
+            "6",
+            "2,78%"
+          ],
+          [
+            "6",
+            "10",
+            "4,63%"
+          ],
+          [
+            "7",
+            "15",
+            "6,94%"
+          ],
+          [
+            "8",
+            "21",
+            "9,72%"
+          ],
+          [
+            "9",
+            "25",
+            "11,57%"
+          ],
+          [
+            "10",
+            "27",
+            "12,50%"
+          ],
+          [
+            "11",
+            "27",
+            "12,50%"
+          ],
+          [
+            "12",
+            "25",
+            "11,57%"
+          ],
+          [
+            "13",
+            "21",
+            "9,72%"
+          ],
+          [
+            "14",
+            "15",
+            "6,94%"
+          ],
+          [
+            "15",
+            "10",
+            "4,63%"
+          ],
+          [
+            "16",
+            "6",
+            "2,78%"
+          ],
+          [
+            "17",
+            "3",
+            "1,39%"
+          ],
+          [
+            "18",
+            "1",
+            "0,46%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Vì sao tổng điểm 10 và 11 dễ ra nhất?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Vì sao tổng điểm 10 và 11 dễ ra nhất?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Mỗi tổng có 27 cách tạo thành, nhiều nhất trong 16 tổng, tương đương 12,50%. Các tổ hợp như 3-3-4, 2-4-4 hay 1-3-6 đều cho tổng 10. Với ba viên xúc xắc, những tổng nằm gần giữa có nhiều cách tạo thành hơn các tổng ở hai đầu.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Mỗi tổng có 27 cách tạo thành, nhiều nhất trong 16 tổng, tương đương 12,50%. Các tổ hợp như 3-3-4, 2-4-4 hay 1-3-6 đều cho tổng 10. Với ba viên xúc xắc, những tổng nằm gần giữa có nhiều cách tạo thành hơn các tổng ở hai đầu.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Vì sao tổng điểm 3 và 18 hiếm nhất?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Vì sao tổng điểm 3 và 18 hiếm nhất?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Tổng 3 chỉ có một cách là 1-1-1, tổng 18 chỉ có 6-6-6. Mỗi tổng chiếm 1/216, khoảng 0,46%.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Tổng 3 chỉ có một cách là 1-1-1, tổng 18 chỉ có 6-6-6. Mỗi tổng chiếm 1/216, khoảng 0,46%.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Đừng nhầm hai loại xác suất: Đọc xong bảng này, rất dễ lấy 12,50% làm xác suất của Xỉu. Thật ra đó chỉ là xác suất của tổng 10. Xỉu là cả một nhóm điểm, nên phải cộng các tổng lại, rồi trừ đi bộ ba như ở phần trước.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Đừng nhầm hai loại xác suất:",
+            "href": ""
+          },
+          {
+            "text": " Đọc xong bảng này, rất dễ lấy 12,50% làm xác suất của Xỉu. Thật ra đó chỉ là xác suất của tổng 10. Xỉu là cả một nhóm điểm, nên phải cộng các tổng lại, rồi trừ đi bộ ba như ở phần trước.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Những Hiểu Lầm Hay Gặp Về Xác Suất Ra Tài, Ra Xỉu",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Những Hiểu Lầm Hay Gặp Về Xác Suất Ra Tài, Ra Xỉu",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Ra Tài nhiều lần liên tiếp, lượt sau có dễ ra Xỉu hơn không?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Ra Tài nhiều lần liên tiếp, lượt sau có dễ ra Xỉu hơn không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Ra Tài 5 lần liền có xác suất khoảng 0,4861⁵ ≈ 2,7%. Nghe hiếm thật, nhưng đó là xác suất tính trước khi tung cả chuỗi.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Ra Tài 5 lần liền có xác suất khoảng 0,4861⁵ ≈ 2,7%. Nghe hiếm thật, nhưng đó là xác suất tính trước khi tung cả chuỗi.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Khi 5 lần Tài đã xảy ra, lượt thứ sáu vẫn chỉ có khoảng 48,61% cho mỗi cửa. Theo định nghĩa về biến cố độc lập trên Wolfram MathWorld, kết quả lượt trước không làm đổi xác suất lượt sau.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Khi 5 lần Tài đã xảy ra, lượt thứ sáu vẫn chỉ có khoảng 48,61% cho mỗi cửa. Theo định nghĩa về",
+            "href": ""
+          },
+          {
+            "text": " ",
+            "href": "https://mathworld.wolfram.com/IndependentEvents.html"
+          },
+          {
+            "text": "biến cố độc lập trên Wolfram MathWorld",
+            "href": "https://mathworld.wolfram.com/IndependentEvents.html"
+          },
+          {
+            "text": ", kết quả lượt trước không làm đổi xác suất lượt sau.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Giả sử bảng lịch sử ghi Tài sáu lượt liên tiếp, và có người tin rằng “sắp đến lượt Xỉu” nên dựa vào đó để chọn cửa. Cách nghĩ này không có cơ sở toán học, vì chuỗi cũ không làm đổi xác suất của lượt kế tiếp. Đó chính là “ngụy biện của con bạc”.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Giả sử bảng lịch sử ghi Tài sáu lượt liên tiếp, và có người tin rằng “sắp đến lượt Xỉu” nên dựa vào đó để chọn cửa. Cách nghĩ này không có cơ sở toán học, vì chuỗi cũ không làm đổi xác suất của lượt kế tiếp. Đó chính là “ngụy biện của con bạc”.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Lịch sử kết quả có cho biết lượt sau không?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Lịch sử kết quả có cho biết lượt sau không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Lịch sử chỉ ghi lại việc đã xảy ra. Nó hữu ích để xem lại, chứ không giúp suy ra tương lai. Mẫu ngắn có thể lệch khá xa lý thuyết, nhưng sự lệch ấy không phải là tín hiệu.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Lịch sử chỉ ghi lại việc đã xảy ra. Nó hữu ích để xem lại, chứ không giúp suy ra tương lai. Mẫu ngắn có thể lệch khá xa lý thuyết, nhưng sự lệch ấy không phải là tín hiệu.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Công cụ dự đoán có đổi được xác suất không?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Công cụ dự đoán có đổi được xác suất không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Không. Trong mô hình của bài này, công cụ dự đoán không làm thay đổi xác suất lý thuyết của một lượt tung, vì ba viên xúc xắc vẫn tạo ra 216 kết quả với cơ hội như nhau. Vì vậy, lời hứa “soi cầu chính xác” không có cơ sở toán học.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Không. Trong mô hình của bài này, công cụ dự đoán không làm thay đổi xác suất lý thuyết của một lượt tung, vì ba viên xúc xắc vẫn tạo ra 216 kết quả với cơ hội như nhau. Vì vậy, lời hứa “soi cầu chính xác” không có cơ sở toán học.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Xóc Đĩa thì khác. Nếu các lượt chơi được vận hành độc lập, kết quả trước cũng không đổi xác suất của lượt sau. Tuy nhiên, cơ chế tạo kết quả không giống Tài Xỉu, nên xác suất phải tính theo luật riêng của trò này.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xóc Đĩa",
+            "href": "/game-kuwin"
+          },
+          {
+            "text": " thì khác. Nếu các lượt chơi được vận hành độc lập, kết quả trước cũng không đổi xác suất của lượt sau. Tuy nhiên, cơ chế tạo kết quả không giống Tài Xỉu, nên xác suất phải tính theo luật riêng của trò này.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Góc nhìn toán học: Có thể nhớ một nguyên tắc đơn giản: xúc xắc không có trí nhớ. Mỗi lượt tung là một phép thử mới, nên chuỗi cũ không làm lệch lượt sau. Hiểu điều này, bạn sẽ bớt bị cuốn theo cảm giác “sắp đến lượt”.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Góc nhìn toán học",
+            "href": ""
+          },
+          {
+            "text": ": Có thể nhớ một nguyên tắc đơn giản: xúc xắc không có trí nhớ. Mỗi lượt tung là một phép thử mới, nên chuỗi cũ không làm lệch lượt sau. Hiểu điều này, bạn sẽ bớt bị cuốn theo cảm giác “sắp đến lượt”.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Xác Suất, Tỷ Lệ Trả Thưởng Và RTP: Đọc Con Số Trên Nền Tảng Thế Nào?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác Suất, Tỷ Lệ Trả Thưởng Và RTP: Đọc Con Số Trên Nền Tảng Thế Nào?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Xác suất thắng, tỷ lệ trả thưởng và RTP khác nhau ra sao?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác suất thắng, tỷ lệ trả thưởng và RTP khác nhau ra sao?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Xác suất thắng cho biết khả năng một kết quả xảy ra. Tỷ lệ trả thưởng cho biết người chơi nhận được bao nhiêu khi thắng, theo luật của từng phiên bản. RTP là tỷ lệ hoàn trả lý thuyết, tính từ cả hai yếu tố trên. Vì vậy, 48,61% không phải là RTP.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác suất thắng cho biết khả năng một kết quả xảy ra. Tỷ lệ trả thưởng cho biết người chơi nhận được bao nhiêu khi thắng, theo luật của từng phiên bản. RTP là tỷ lệ hoàn trả lý thuyết, tính từ cả hai yếu tố trên. Vì vậy, 48,61% không phải là RTP.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Giả sử trả thưởng 1:1, nghĩa là thắng thì lãi ròng 1 đơn vị và nhận lại tiền cược. Trong mô hình minh họa này, bộ ba đồng nhất được tính là thua ở cả hai cửa.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Giả sử trả thưởng 1:1, nghĩa là thắng thì lãi ròng 1 đơn vị và nhận lại tiền cược. Trong mô hình minh họa này, bộ ba đồng nhất được tính là thua ở cả hai cửa.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Giá trị kỳ vọng khi đó là (105 − 111) ÷ 216 ≈ −2,78% trên mỗi đơn vị. RTP là (105 × 2) ÷ 216 ≈ 97,22%, trong đó số 2 là tiền cược cộng lãi ròng. Đây chỉ là con số minh họa, không phải dữ liệu của nền tảng nào, cũng không phải lời khuyên đặt cược.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Giá trị kỳ vọng khi đó là (105 − 111) ÷ 216 ≈ −2,78% trên mỗi đơn vị. RTP là (105 × 2) ÷ 216 ≈ 97,22%, trong đó số 2 là tiền cược cộng lãi ròng. Đây chỉ là con số minh họa, không phải dữ liệu của nền tảng nào, cũng không phải lời khuyên đặt cược.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Ba điều nên kiểm tra khi đọc tỷ lệ tài xỉu",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Ba điều nên kiểm tra khi đọc tỷ lệ tài xỉu",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Khi thấy một tỷ lệ được quảng cáo, bạn có thể tự hỏi ba câu:",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Khi thấy một tỷ lệ được quảng cáo, bạn có thể tự hỏi ba câu:",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Bộ ba đồng nhất được xử lý thế nào?",
+        "num_id": "1",
+        "num_format": "bullet",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Bộ ba đồng nhất được xử lý thế nào?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Bảng trả thưởng có được công bố rõ ràng không?",
+        "num_id": "1",
+        "num_format": "bullet",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Bảng trả thưởng có được công bố rõ ràng không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Tỷ lệ quảng cáo có đối chiếu được với 216 kết quả không?",
+        "num_id": "1",
+        "num_format": "bullet",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Tỷ lệ quảng cáo có đối chiếu được với 216 kết quả không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Bạn có thể xem thêm cách chúng tôi đánh giá và so sánh nền tảng game bài ở chuyên mục TOP GAME BÀI. Xác suất giúp hiểu cơ chế, nhưng không đủ để chứng minh một nền tảng công bằng.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Bạn có thể xem thêm",
+            "href": ""
+          },
+          {
+            "text": " ",
+            "href": "/blog"
+          },
+          {
+            "text": "cách chúng tôi đánh giá và so sánh nền tảng game bài",
+            "href": "/blog"
+          },
+          {
+            "text": " ở chuyên mục TOP GAME BÀI. Xác suất giúp hiểu cơ chế, nhưng không đủ để chứng minh một nền tảng công bằng.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Câu Hỏi Thường Gặp Về Xác Suất Tài Xỉu",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Câu Hỏi Thường Gặp Về Xác Suất Tài Xỉu",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Xác suất tài xỉu là bao nhiêu?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác suất tài xỉu là bao nhiêu?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Theo quy tắc phổ biến, mỗi cửa khoảng 48,61%, còn bộ ba đồng nhất chiếm 2,78%. Hai cửa cộng lại là 97,22%, phần còn lại thuộc về bộ ba.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Theo quy tắc phổ biến, mỗi cửa khoảng 48,61%, còn bộ ba đồng nhất chiếm 2,78%. Hai cửa cộng lại là 97,22%, phần còn lại thuộc về bộ ba.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Vì sao có nơi ghi tỷ lệ 50%?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Vì sao có nơi ghi tỷ lệ 50%?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Có thể họ chia phạm vi điểm khác hoặc tính bộ ba theo cách khác. Chẳng hạn, chia thành 3–10 và 11–18 thì mỗi cửa đúng 50%. Vì vậy, hãy đọc kỹ luật trước khi so sánh các con số.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Có thể họ chia phạm vi điểm khác hoặc tính bộ ba theo cách khác. Chẳng hạn, chia thành 3–10 và 11–18 thì mỗi cửa đúng 50%. Vì vậy, hãy đọc kỹ luật trước khi so sánh các con số.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Tổng điểm nào dễ ra nhất?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Tổng điểm nào dễ ra nhất?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Tổng 10 và 11, mỗi tổng có 27/216 cách, khoảng 12,50%. Đây là xác suất của từng tổng điểm, không phải của cả cửa Tài hay Xỉu.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Tổng 10 và 11, mỗi tổng có 27/216 cách, khoảng 12,50%. Đây là xác suất của từng tổng điểm, không phải của cả cửa Tài hay Xỉu.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Soi cầu có làm tăng xác suất thắng không?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Soi cầu có làm tăng xác suất thắng không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Không. Lịch sử kết quả chỉ ghi lại việc đã xảy ra, nên không đổi được xác suất của lượt tiếp theo. Nếu các lượt tung độc lập, mỗi lượt đều bắt đầu từ cùng một mô hình.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Không. Lịch sử kết quả chỉ ghi lại việc đã xảy ra, nên không đổi được xác suất của lượt tiếp theo. Nếu các lượt tung độc lập, mỗi lượt đều bắt đầu từ cùng một mô hình.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Xóc Đĩa có dùng chung bảng xác suất này không?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xóc Đĩa có dùng chung bảng xác suất này không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Không. Hai trò chơi có cơ chế khác nhau, nên cần xem luật riêng của từng trò. Bảng 216 kết quả ở trên chỉ áp dụng cho mô hình ba viên xúc xắc.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Không. Hai trò chơi có cơ chế khác nhau, nên cần xem luật riêng của từng trò. Bảng 216 kết quả ở trên chỉ áp dụng cho mô hình ba viên xúc xắc.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Xác suất có phải tiêu chí duy nhất để đánh giá một nền tảng không?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác suất có phải tiêu chí duy nhất để đánh giá một nền tảng không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Không. Bạn còn cần xem luật chơi, điều kiện trả thưởng, điều khoản sử dụng và thông tin đơn vị vận hành. Xác suất giúp hiểu cơ chế, nhưng không đủ để chứng minh một nền tảng công bằng.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Không. Bạn còn cần xem luật chơi, điều kiện trả thưởng, điều khoản sử dụng và thông tin đơn vị vận hành. Xác suất giúp hiểu cơ chế, nhưng không đủ để chứng minh một nền tảng công bằng.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Kết Luận",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Kết Luận",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Xác suất đến từ luật chơi và số tổ hợp. Hiểu nó để đọc thông tin tỉnh táo hơn, chứ không phải để đoán kết quả. Những hoạt động liên quan đến tiền thật còn chịu sự điều chỉnh của pháp luật và tiềm ẩn rủi ro tài chính. Nếu thấy khó kiểm soát bản thân, hãy dừng lại.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Xác suất đến từ luật chơi và số tổ hợp. Hiểu nó để đọc thông tin tỉnh táo hơn, chứ không phải để đoán kết quả. Những hoạt động liên quan đến tiền thật còn chịu sự điều chỉnh của pháp luật và tiềm ẩn rủi ro tài chính. Nếu thấy khó kiểm soát bản thân, hãy dừng lại.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Muốn tìm hiểu cơ chế của những trò chơi khác, bạn có thể xem chuyên mục Game Bài Đổi Thưởng.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Muốn tìm hiểu cơ chế của những trò chơi khác, bạn có thể xem chuyên mục",
+            "href": ""
+          },
+          {
+            "text": " ",
+            "href": "/game-kuwin"
+          },
+          {
+            "text": "Game Bài Đổi Thưởng",
+            "href": "/game-kuwin"
+          },
+          {
+            "text": ".",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Phương pháp tính và nguồn tham khảo: Bài viết dùng mô hình ba xúc xắc công bằng, mỗi viên sáu mặt với cơ hội như nhau, tạo ra 216 kết quả có thứ tự. Quy tắc áp dụng là Tài 11–17, Xỉu 4–10, bộ ba bị loại khỏi cả hai cửa. Nguồn tham khảo gồm Wizard of Odds (phân bố xác suất) và Wolfram MathWorld (biến cố độc lập).",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Phương pháp tính và nguồn tham khảo:",
+            "href": ""
+          },
+          {
+            "text": " Bài viết dùng mô hình ba xúc xắc công bằng, mỗi viên sáu mặt với cơ hội như nhau, tạo ra 216 kết quả có thứ tự. Quy tắc áp dụng là Tài 11–17, Xỉu 4–10, bộ ba bị loại khỏi cả hai cửa. Nguồn tham khảo gồm Wizard of Odds (phân bố xác suất) và Wolfram MathWorld (biến cố độc lập).",
+            "href": ""
+          }
+        ]
+      }
+    ]
+  }
+}
