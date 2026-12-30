@@ -216,7 +216,6 @@ body {
 .blog-carousel .blog-card-more { font-size: .84rem; line-height: 1.3; }
 .blog-card-more { display: inline-flex; gap: 8px; align-items: center; }
 .recent-blog { margin-top: 42px; }
-.recent-blog.content-wrap { padding: clamp(16px, 2.5vw, 30px); border: 1px solid #c7dfe7; border-radius: 18px; background: #f4fafcf2; }
 .recent-blog > h2 { margin: 0 0 16px; padding-left: 12px; border-left: 4px solid var(--ocean); color: var(--deep); font-size: clamp(1.35rem, 2.2vw, 1.8rem); line-height: 1.3; text-align: left; }
 .recent-blog .blog-carousel { margin-top: 0; }
 .recent-blog .blog-grid { align-items: stretch; padding: 4px 0; }
@@ -281,7 +280,6 @@ body {
 }
 @media (max-width: 480px) {
   .recent-blog .blog-grid { grid-auto-columns: 100%; }
-  .recent-blog.content-wrap { padding: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
