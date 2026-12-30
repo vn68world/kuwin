@@ -24,6 +24,7 @@ PAGES = [
   {file:'lay-mat-khau-kuwin.html',slug:'lay-mat-khau-kuwin',nav:'Lấy Mật Khẩu Kuwin',published_at:'2026-12-03',modified_at:'2026-12-03'},
   {file:'cach-cap-nhat-app-kuwin.html',slug:'cach-cap-nhat-app-kuwin',nav:'Cách Cập Nhật App Kuwin',published_at:'2026-12-10',modified_at:'2026-12-10'},
   {file:'dang-ky-loi.html',slug:'dang-ky-loi',nav:'Kuwin Đăng Ký Lỗi',parent_slug:'dang-ky',published_at:'2026-12-16',modified_at:'2026-12-16',trailing_slash:true},
+  {file:'kuwin-app-khong-mo-duoc.html',slug:'kuwin-app-khong-mo-duoc',nav:'Kuwin App Không Mở',parent_slug:'tai-kuwin',published_at:'2026-12-30',modified_at:'2026-12-30',trailing_slash:true},
   {file:'gioi-thieu.html',slug:'gioi-thieu',nav:'Giới Thiệu'},
   {file:'lien-he.html',slug:'lien-he',nav:'Liên Hệ'},
   {file:'dieu-khoan-su-dung.html',slug:'dieu-khoan-su-dung',nav:'Điều Khoản Sử Dụng'},
@@ -36,6 +37,10 @@ IMAGE_PLACEMENT_OVERRIDES = {
   'dang-ky-loi.html' => {
     'kuwin-dang-ky-loi-kiem-tra.webp' => 'Xác Nhận Trạng Thái Sau Khi Gửi Thông Tin',
     'kuwin-dang-ky-loi-bao-mat.webp' => 'Lưu Ý Bảo Mật Khi Xử Lý Lỗi Đăng Ký Kuwin'
+  },
+  'kuwin-app-khong-mo-duoc.html' => {
+    '01-kuwin-app-khong-mo-duoc/kuwin-app-khong-mo-2.webp' => 'Kiểm tra dung lượng và kết nối trên điện thoại',
+    '01-kuwin-app-khong-mo-duoc/kuwin-app-khong-mo-3.webp' => 'Phân biệt lỗi ứng dụng và lỗi trình duyệt'
   }
 }
 
@@ -123,7 +128,7 @@ def article_body(data, page_file = nil)
   end || blocks.length)
   inserts = Hash.new { |h, k| h[k] = [] }
   headings = blocks.each_index.select { |i| blocks[i]['type'] == 'p' && blocks[i]['level'] == 2 }
-  toc_enabled = page_file && %w[kuwin-web.html dang-nhap-kuwin.html lay-mat-khau-kuwin.html cach-cap-nhat-app-kuwin.html dang-ky-loi.html].include?(page_file)
+  toc_enabled = page_file && PAGES.any? { |page| page[:file] == page_file && page[:published_at] }
   toc_items = []
   if toc_enabled
     blocks.each_index do |i|
@@ -357,7 +362,8 @@ PAGES.each do |page|
   elsif page[:slug] == 'cach-cap-nhat-app-kuwin'
     '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Kuwin</a><span aria-hidden="true"> › </span><a href="/tai-kuwin">Tải Kuwin</a><span aria-hidden="true"> › </span><span aria-current="page">'+esc(page[:nav])+'</span></nav>'
   elsif page[:parent_slug]
-    '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Kuwin</a><span aria-hidden="true"> › </span><a href="/'+esc(page[:parent_slug])+'">Đăng Ký</a><span aria-hidden="true"> › </span><span aria-current="page">'+esc(page[:nav])+'</span></nav>'
+    parent = PAGES.find { |entry| entry[:slug] == page[:parent_slug] }
+    '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Kuwin</a><span aria-hidden="true"> › </span><a href="/'+esc(page[:parent_slug])+'">'+esc(parent ? parent[:nav] : page[:parent_slug])+'</a><span aria-hidden="true"> › </span><span aria-current="page">'+esc(page[:nav])+'</span></nav>'
   else
     '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Kuwin</a><span aria-hidden="true"> › </span><span aria-current="page">'+esc(page[:nav])+'</span></nav>'
   end
@@ -435,7 +441,7 @@ PAGES.each do |page|
       date = Date.parse(entry[:published_at])
       %(<article class="blog-card"><a class="blog-card-image" href="#{page_path(entry)}"><img src="/assets/#{esc(image['filename'])}" alt="#{esc(clean_image_label(image['alt']))}" title="#{esc(clean_image_label(image['title']))}" subject="#{esc(clean_image_label(image['subject']))}" loading="lazy"></a><div class="blog-card-content"><time class="blog-card-date" datetime="#{date.iso8601}">#{date.strftime('%d/%m/%Y')}</time><h3><a href="#{page_path(entry)}">#{esc(post['title'])}</a></h3><p>#{esc(post['description'])}</p><a class="blog-card-more" href="#{page_path(entry)}">Đọc bài viết →</a></div></article>)
     end.join
-    recent_blog_section = %(<section class="recent-blog content-wrap"><h2>Bài viết Blog mới nhất</h2><div class="blog-carousel" data-blog-carousel><button class="blog-carousel-button blog-carousel-prev" type="button" aria-label="Bài viết trước" data-carousel-prev>‹</button><div class="blog-grid" data-carousel-track>#{recent_cards}</div><button class="blog-carousel-button blog-carousel-next" type="button" aria-label="Bài viết tiếp theo" data-carousel-next>›</button></div></section>)
+    recent_blog_section = %(<section class="recent-blog content-wrap"><h2>Bài viết mới nhất</h2><div class="blog-carousel" data-blog-carousel><button class="blog-carousel-button blog-carousel-prev" type="button" aria-label="Bài viết trước" data-carousel-prev>‹</button><div class="blog-grid" data-carousel-track>#{recent_cards}</div><button class="blog-carousel-button blog-carousel-next" type="button" aria-label="Bài viết tiếp theo" data-carousel-next>›</button></div></section>)
   else
     recent_blog_section = ''
   end

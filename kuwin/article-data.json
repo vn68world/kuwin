@@ -17807,5 +17807,617 @@
         ]
       }
     ]
+  },
+  "kuwin-app-khong-mo-duoc.html": {
+    "source": "01-kuwin-app-khong-mo-duoc.docx",
+    "title": "Kuwin App không mở và cách kiểm tra trên điện thoại tại nhà",
+    "description": "Kiểm tra biểu hiện ứng dụng tự đóng, đứng ở màn hình tải hoặc báo lỗi. Xem dung lượng, kết nối và cách ghi thông tin an toàn trước khi liên hệ hỗ trợ.",
+    "images": [
+      {
+        "subject": "Minh họa màn hình lỗi trong hướng dẫn Kuwin trong thực tế",
+        "title": "Màn hình lỗi trong hướng dẫn kiểm tra Kuwin trong thực tế",
+        "alt": "Hình minh họa màn hình lỗi khi kiểm tra Kuwin trong thực tế",
+        "filename": "01-kuwin-app-khong-mo-duoc/kuwin-app-khong-mo-1.webp",
+        "placement": ""
+      },
+      {
+        "subject": "Minh họa dung lượng máy trong hướng dẫn Kuwin trong thực tế",
+        "title": "Dung lượng máy trong hướng dẫn kiểm tra Kuwin trong thực tế",
+        "alt": "Hình minh họa dung lượng máy khi kiểm tra Kuwin khi chơi bài",
+        "filename": "01-kuwin-app-khong-mo-duoc/kuwin-app-khong-mo-2.webp",
+        "placement": ""
+      },
+      {
+        "subject": "Minh họa kết nối mạng trong hướng dẫn Kuwin trong thực tế",
+        "title": "Kết nối mạng trong hướng dẫn kiểm tra Kuwin trong thực tế",
+        "alt": "Hình minh họa kết nối mạng khi kiểm tra Kuwin trong thực tế",
+        "filename": "01-kuwin-app-khong-mo-duoc/kuwin-app-khong-mo-3.webp",
+        "placement": ""
+      }
+    ],
+    "body": [
+      {
+        "type": "p",
+        "level": 1,
+        "text": "Kuwin App Không Mở – Cách kiểm tra và những điều cần biết",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Kuwin App Không Mở – Cách kiểm tra và những điều cần biết",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Nếu Kuwin App không mở, hãy ghi lại điều xảy ra ngay sau khi bạn chạm vào biểu tượng. Ứng dụng có thể đóng ngay, đứng ở màn hình tải hoặc hiện một thông báo. Ba biểu hiện này cần được kiểm tra theo những hướng khác nhau. Bạn có thể bắt đầu bằng cách xem phiên bản thiết bị, dung lượng còn trống và kết nối mạng trước khi tìm hỗ trợ.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Nếu Kuwin App không mở, hãy ghi lại điều xảy ra ngay sau khi bạn chạm vào biểu tượng. Ứng dụng có thể đóng ngay, đứng ở màn hình tải hoặc hiện một thông báo. Ba biểu hiện này cần được kiểm tra theo những hướng khác nhau. Bạn có thể bắt đầu bằng cách xem phiên bản thiết bị, dung lượng còn trống và kết nối mạng trước khi tìm hỗ trợ.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Thông tin dưới đây giúp bạn kiểm tra các vấn đề phổ biến trên điện thoại. Để xem phạm vi nội dung về tải và cài đặt, bạn có thể tham khảo Tải App Kuwin. Nếu thiết bị hiển thị cảnh báo bảo mật, hãy dừng lại và xác minh nguồn ứng dụng trước khi thực hiện bước tiếp theo.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Thông tin dưới đây giúp bạn kiểm tra các vấn đề phổ biến trên điện thoại. Để xem phạm vi nội dung về tải và cài đặt, bạn có thể tham khảo ",
+            "href": ""
+          },
+          {
+            "text": "Tải App Kuwin",
+            "href": "https://kuwingame.co.com/tai-kuwin/"
+          },
+          {
+            "text": ". Nếu thiết bị hiển thị cảnh báo bảo mật, hãy dừng lại và xác minh nguồn ứng dụng trước khi thực hiện bước tiếp theo.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Nhận biết biểu hiện khi ứng dụng không mở",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Nhận biết biểu hiện khi ứng dụng không mở",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Trước hết, hãy phân biệt ứng dụng đóng ngay với ứng dụng vẫn hiển thị màn hình tải. Nếu ứng dụng tự đóng và bạn trở về màn hình chính, hãy ghi lại thời điểm xảy ra lỗi. Nếu màn hình tải vẫn còn, hãy xem có thông báo nào xuất hiện hay không. Thông tin trên màn hình có thể giúp bạn xác định bước cần kiểm tra tiếp theo.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Trước hết, hãy phân biệt ứng dụng đóng ngay với ứng dụng vẫn hiển thị màn hình tải. Nếu ứng dụng tự đóng và bạn trở về màn hình chính, hãy ghi lại thời điểm xảy ra lỗi. Nếu màn hình tải vẫn còn, hãy xem có thông báo nào xuất hiện hay không. Thông tin trên màn hình có thể giúp bạn xác định bước cần kiểm tra tiếp theo.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Bạn cũng nên ghi rõ lỗi bắt đầu từ lúc nào. Chẳng hạn, nếu ứng dụng từng mở được nhưng hiện không phản hồi, hãy xem gần đây bạn có thay đổi phiên bản hệ điều hành hay không. Việc hai sự kiện xảy ra gần nhau chưa đủ để kết luận một thay đổi là nguyên nhân. Ghi lại cả những điều chưa chắc chắn để tránh bỏ sót thông tin.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Bạn cũng nên ghi rõ lỗi bắt đầu từ lúc nào. Chẳng hạn, nếu ứng dụng từng mở được nhưng hiện không phản hồi, hãy xem gần đây bạn có thay đổi phiên bản hệ điều hành hay không. Việc hai sự kiện xảy ra gần nhau chưa đủ để kết luận một thay đổi là nguyên nhân. Ghi lại cả những điều chưa chắc chắn để tránh bỏ sót thông tin.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Nếu bạn chỉ sử dụng trình duyệt, hãy xác định rõ trang nào không mở được. Một trang web không tải và một ứng dụng tự đóng là hai hiện tượng khác nhau. Khi liên hệ hỗ trợ, hãy mô tả cách bạn mở nội dung và thông báo đã thấy. Đừng gọi mọi lỗi trên điện thoại là lỗi cài đặt nếu tệp đã cài xong.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Nếu bạn chỉ sử dụng trình duyệt, hãy xác định rõ trang nào không mở được. Một trang web không tải và một ứng dụng tự đóng là hai hiện tượng khác nhau. Khi liên hệ hỗ trợ, hãy mô tả cách bạn mở nội dung và thông báo đã thấy. Đừng gọi mọi lỗi trên điện thoại là lỗi cài đặt nếu tệp đã cài xong.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Kiểm tra dung lượng và kết nối trên điện thoại",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Kiểm tra dung lượng và kết nối trên điện thoại",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Mở phần cài đặt của điện thoại để xem dung lượng còn trống. Nếu thiết bị báo bộ nhớ gần đầy, hãy kiểm tra những tệp bạn có thể sao lưu hoặc quản lý an toàn. Tránh xóa dữ liệu ứng dụng khi chưa biết dữ liệu đó có được lưu ở nơi khác hay không. Sau khi kiểm tra, bạn có thể thử mở lại một lần và quan sát sự thay đổi.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Mở phần cài đặt của điện thoại để xem dung lượng còn trống. Nếu thiết bị báo bộ nhớ gần đầy, hãy kiểm tra những tệp bạn có thể sao lưu hoặc quản lý an toàn. Tránh xóa dữ liệu ứng dụng khi chưa biết dữ liệu đó có được lưu ở nơi khác hay không. Sau khi kiểm tra, bạn có thể thử mở lại một lần và quan sát sự thay đổi.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Nếu ứng dụng dừng ở bước cần kết nối, hãy thử mở một trang web quen thuộc bằng cùng mạng. Khi nhiều trang đều không tải, bạn nên kiểm tra kết nối trước. Nếu trang khác hoạt động bình thường, kết quả đó chỉ cho thấy kết nối có thể sử dụng trong một số trường hợp. Nó chưa xác nhận trạng thái của dịch vụ mà ứng dụng đang truy cập.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Nếu ứng dụng dừng ở bước cần kết nối, hãy thử mở một trang web quen thuộc bằng cùng mạng. Khi nhiều trang đều không tải, bạn nên kiểm tra kết nối trước. Nếu trang khác hoạt động bình thường, kết quả đó chỉ cho thấy kết nối có thể sử dụng trong một số trường hợp. Nó chưa xác nhận trạng thái của dịch vụ mà ứng dụng đang truy cập.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Bạn có thể ghi lại loại kết nối đang dùng và thời điểm kiểm tra. Nếu chuyển giữa Wi-Fi và dữ liệu di động, hãy lưu ý kết quả của từng lần thử. Không cần lặp lại nhiều lần khi thông báo vẫn giống nhau. Hướng dẫn Android mô tả một số bước kiểm tra ứng dụng không hoạt động trên thiết bị Android.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Bạn có thể ghi lại loại kết nối đang dùng và thời điểm kiểm tra. Nếu chuyển giữa Wi-Fi và dữ liệu di động, hãy lưu ý kết quả của từng lần thử. Không cần lặp lại nhiều lần khi thông báo vẫn giống nhau. ",
+            "href": ""
+          },
+          {
+            "text": "Hướng dẫn Android",
+            "href": "https://support.google.com/android/answer/2668665"
+          },
+          {
+            "text": " mô tả một số bước kiểm tra ứng dụng không hoạt động trên thiết bị Android.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Hãy che thông tin cá nhân khi lưu ảnh lỗi. Không chia sẻ mật khẩu hoặc mã xác thực với người khác.",
+        "num_id": "",
+        "num_format": "",
+        "quote": true,
+        "runs": [
+          {
+            "text": "Hãy che thông tin cá nhân khi lưu ảnh lỗi. Không chia sẻ mật khẩu hoặc mã xác thực với người khác.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Phân biệt lỗi ứng dụng và lỗi trình duyệt",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Phân biệt lỗi ứng dụng và lỗi trình duyệt",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "So sánh biểu hiện trên ứng dụng và trình duyệt",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "So sánh biểu hiện trên ứng dụng và trình duyệt",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Nếu một trang web mở được nhưng ứng dụng vẫn tự đóng, hãy ghi rõ hai kết quả. Trình duyệt và ứng dụng có thể sử dụng những thành phần khác nhau. Vì vậy, kết quả trên trình duyệt không chứng minh ứng dụng đang hoạt động đúng. Bạn cũng không nên dựa vào một lần truy cập thành công để kết luận mọi chức năng đều bình thường. Khi kiểm tra địa chỉ truy cập, bạn có thể tham khảo trang chủ Kuwin.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Nếu một trang web mở được nhưng ứng dụng vẫn tự đóng, hãy ghi rõ hai kết quả. Trình duyệt và ứng dụng có thể sử dụng những thành phần khác nhau. Vì vậy, kết quả trên trình duyệt không chứng minh ứng dụng đang hoạt động đúng. Bạn cũng không nên dựa vào một lần truy cập thành công để kết luận mọi chức năng đều bình thường.",
+            "href": ""
+          },
+          {
+            "text": " Khi kiểm tra địa chỉ truy cập, bạn có thể tham khảo ",
+            "href": ""
+          },
+          {
+            "text": "trang chủ Kuwin",
+            "href": "/"
+          },
+          {
+            "text": ".",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Kiểm tra thông tin thiết bị trên iPhone và Android",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Kiểm tra thông tin thiết bị trên iPhone và Android",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Trên iPhone, bạn có thể xem ứng dụng trong phần dung lượng thiết bị. Theo hướng dẫn của Apple, phần cài đặt dung lượng cung cấp thông tin về ứng dụng đã cài và mức sử dụng bộ nhớ. Nếu ứng dụng không xuất hiện trong danh sách bạn đang xem, hãy kiểm tra lại tên trước khi đưa ra kết luận. Đừng cài thêm hồ sơ cấu hình chỉ vì một trang yêu cầu thực hiện.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Trên iPhone, bạn có thể xem ứng dụng trong phần dung lượng thiết bị. Theo ",
+            "href": ""
+          },
+          {
+            "text": "hướng dẫn của Apple",
+            "href": "https://support.apple.com/en-gb/108429"
+          },
+          {
+            "text": ", phần cài đặt dung lượng cung cấp thông tin về ứng dụng đã cài và mức sử dụng bộ nhớ. Nếu ứng dụng không xuất hiện trong danh sách bạn đang xem, hãy kiểm tra lại tên trước khi đưa ra kết luận. Đừng cài thêm hồ sơ cấu hình chỉ vì một trang yêu cầu thực hiện.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Trên Android, hãy ghi lại phiên bản hệ điều hành trong phần thông tin điện thoại. Tên các mục có thể khác nhau tùy thiết bị. Bạn có thể đối chiếu thông tin này với yêu cầu được công bố cho đúng phiên bản ứng dụng. Khi chưa tìm thấy yêu cầu rõ ràng, hãy ghi rằng khả năng tương thích chưa được xác nhận.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Trên Android, hãy ghi lại phiên bản hệ điều hành trong phần thông tin điện thoại. Tên các mục có thể khác nhau tùy thiết bị. Bạn có thể đối chiếu thông tin này với yêu cầu được công bố cho đúng phiên bản ứng dụng. Khi chưa tìm thấy yêu cầu rõ ràng, hãy ghi rằng khả năng tương thích chưa được xác nhận.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Ghi lại kết quả khi thay đổi từng điều kiện",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Ghi lại kết quả khi thay đổi từng điều kiện",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Nếu điện thoại có nhiều tài khoản người dùng, hãy kiểm tra bạn đang xem đúng hồ sơ của mình. Thông tin hiển thị trong phần cài đặt có thể phụ thuộc vào hồ sơ đang mở. Chỉ ghi lại những thông tin cần thiết cho việc kiểm tra. Bạn không cần gửi toàn bộ danh sách ứng dụng hay ảnh màn hình chứa các thông báo riêng tư cho người hỗ trợ.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Nếu điện thoại có nhiều tài khoản người dùng, hãy kiểm tra bạn đang xem đúng hồ sơ của mình. Thông tin hiển thị trong phần cài đặt có thể phụ thuộc vào hồ sơ đang mở. Chỉ ghi lại những thông tin cần thiết cho việc kiểm tra. Bạn không cần gửi toàn bộ danh sách ứng dụng hay ảnh màn hình chứa các thông báo riêng tư cho người hỗ trợ.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Khi so sánh kết quả trước và sau một bước kiểm tra, hãy thay đổi từng điều kiện một nếu có thể. Ví dụ giả định, bạn đổi mạng và đồng thời khởi động lại điện thoại. Nếu ứng dụng mở lại được, bạn chưa thể xác định thay đổi nào có liên quan. Hãy ghi cả hai thao tác vào bản mô tả để tránh kết luận quá sớm.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Khi so sánh kết quả trước và sau một bước kiểm tra, hãy thay đổi từng điều kiện một nếu có thể. Ví dụ giả định, bạn đổi mạng và đồng thời khởi động lại điện thoại. Nếu ứng dụng mở lại được, bạn chưa thể xác định thay đổi nào có liên quan. Hãy ghi cả hai thao tác vào bản mô tả để tránh kết luận quá sớm.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Ghi lại thông báo để liên hệ hỗ trợ",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Ghi lại thông báo để liên hệ hỗ trợ",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Một bản mô tả ngắn thường hữu ích hơn câu nói ứng dụng bị lỗi. Hãy ghi thời gian xảy ra, loại thiết bị, phiên bản hệ điều hành và biểu hiện bạn quan sát được. Nếu màn hình có mã lỗi, bạn có thể ghi lại mã đó sau khi kiểm tra xem nó có chứa thông tin cá nhân hay không. Giữ nguyên cách viết của thông báo để người hỗ trợ dễ đối chiếu.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Một bản mô tả ngắn thường hữu ích hơn câu nói ứng dụng bị lỗi. Hãy ghi thời gian xảy ra, loại thiết bị, phiên bản hệ điều hành và biểu hiện bạn quan sát được. Nếu màn hình có mã lỗi, bạn có thể ghi lại mã đó sau khi kiểm tra xem nó có chứa thông tin cá nhân hay không. Giữ nguyên cách viết của thông báo để người hỗ trợ dễ đối chiếu.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Ví dụ giả định, một người chạm vào biểu tượng rồi quay về màn hình chính. Người đó có thể ghi rằng ứng dụng đóng ngay sau khi mở, trong khi trình duyệt vẫn truy cập được các trang khác. Đây là mô tả hiện tượng, chưa phải kết luận về nguyên nhân. Khi có thêm thông tin về phiên bản, người hỗ trợ sẽ có cơ sở để hỏi tiếp những chi tiết cần thiết.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Ví dụ giả định, một người chạm vào biểu tượng rồi quay về màn hình chính. Người đó có thể ghi rằng ứng dụng đóng ngay sau khi mở, trong khi trình duyệt vẫn truy cập được các trang khác. Đây là mô tả hiện tượng, chưa phải kết luận về nguyên nhân. Khi có thêm thông tin về phiên bản, người hỗ trợ sẽ có cơ sở để hỏi tiếp những chi tiết cần thiết.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Nếu cần gửi ảnh chụp, hãy che tên đăng nhập, số điện thoại và những trường riêng tư khác. Không gửi mật khẩu hoặc mã xác thực. Khi một người lạ yêu cầu các thông tin này để hỗ trợ, hãy dừng cuộc trao đổi và kiểm tra lại kênh liên hệ. Bạn có thể dùng một kênh đã được xác minh để hỏi cách báo lỗi an toàn.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Nếu cần gửi ảnh chụp, hãy che tên đăng nhập, số điện thoại và những trường riêng tư khác. Không gửi mật khẩu hoặc mã xác thực. Khi một người lạ yêu cầu các thông tin này để hỗ trợ, hãy dừng cuộc trao đổi và kiểm tra lại kênh liên hệ. Bạn có thể dùng một kênh đã được xác minh để hỏi cách báo lỗi an toàn.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Khi nào nên dừng thử lại",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Khi nào nên dừng thử lại",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Hãy dừng nếu điện thoại cảnh báo tệp hoặc ứng dụng có rủi ro bảo mật. Không tắt các tính năng bảo vệ của hệ thống để vượt qua cảnh báo. Nếu bạn không xác định được nguồn tệp, hãy giữ nguyên trạng thái và tìm thông tin về bên phát hành. Việc tải lại từ một đường dẫn khác chưa được xác minh có thể làm tăng rủi ro.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Hãy dừng nếu điện thoại cảnh báo tệp hoặc ứng dụng có rủi ro bảo mật. Không tắt các tính năng bảo vệ của hệ thống để vượt qua cảnh báo. Nếu bạn không xác định được nguồn tệp, hãy giữ nguyên trạng thái và tìm thông tin về bên phát hành. Việc tải lại từ một đường dẫn khác chưa được xác minh có thể làm tăng rủi ro.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Bạn cũng nên dừng thao tác khi việc thử lại chỉ tạo ra cùng một thông báo. Lúc này, hãy ghi lại những bước đã thực hiện và kết quả của từng bước. Nếu cần hỗ trợ, cung cấp bản mô tả đã che thông tin riêng tư. Sau khi nhận được hướng dẫn từ một kênh đáng tin cậy, bạn có thể đối chiếu hướng dẫn đó với thiết bị của mình.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Bạn cũng nên dừng thao tác khi việc thử lại chỉ tạo ra cùng một thông báo. Lúc này, hãy ghi lại những bước đã thực hiện và kết quả của từng bước. Nếu cần hỗ trợ, cung cấp bản mô tả đã che thông tin riêng tư. Sau khi nhận được hướng dẫn từ một kênh đáng tin cậy, bạn có thể đối chiếu hướng dẫn đó với thiết bị của mình.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 2,
+        "text": "Câu hỏi bổ sung về lỗi mở ứng dụng",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Câu hỏi bổ sung về lỗi mở ứng dụng",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Nếu không còn tệp cài đặt ban đầu thì có thể kiểm tra nguồn ứng dụng bằng cách nào?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Nếu không còn tệp cài đặt ban đầu thì có thể kiểm tra nguồn ứng dụng bằng cách nào?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Hãy xem thông tin ứng dụng trong cài đặt và đối chiếu với thông tin phát hành có thể xác minh. Nếu chưa xác định được nguồn, đừng cài lại từ một tệp khác chỉ để thử.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Hãy xem thông tin ứng dụng trong cài đặt và đối chiếu với thông tin phát hành có thể xác minh. Nếu chưa xác định được nguồn, đừng cài lại từ một tệp khác chỉ để thử.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Khi điện thoại báo thiếu dung lượng nhưng vẫn còn chỗ trống thì cần kiểm tra thêm điều gì?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Khi điện thoại báo thiếu dung lượng nhưng vẫn còn chỗ trống thì cần kiểm tra thêm điều gì?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Dung lượng trống không nhất thiết bằng dung lượng cần cho quá trình cài đặt. Hãy xem thông báo của hệ thống và kiểm tra những mục chiếm nhiều bộ nhớ trước khi quyết định quản lý dữ liệu.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Dung lượng trống không nhất thiết bằng dung lượng cần cho quá trình cài đặt. Hãy xem thông báo của hệ thống và kiểm tra những mục chiếm nhiều bộ nhớ trước khi quyết định quản lý dữ liệu.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Nếu cùng một lỗi xuất hiện trên hai thiết bị khác nhau thì nên ghi lại thông tin gì?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Nếu cùng một lỗi xuất hiện trên hai thiết bị khác nhau thì nên ghi lại thông tin gì?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Ghi phiên bản hệ điều hành, thời gian và biểu hiện trên từng thiết bị. Hai thiết bị cùng gặp lỗi chưa đủ để xác định nguyên nhân nằm ở dịch vụ.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Ghi phiên bản hệ điều hành, thời gian và biểu hiện trên từng thiết bị. Hai thiết bị cùng gặp lỗi chưa đủ để xác định nguyên nhân nằm ở dịch vụ.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Khi gửi ảnh chụp màn hình để báo lỗi thì cần che những thông tin nào trước khi gửi?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Khi gửi ảnh chụp màn hình để báo lỗi thì cần che những thông tin nào trước khi gửi?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Che tên tài khoản, số điện thoại, mật khẩu và mã xác thực. Kiểm tra cả những thông báo khác có thể xuất hiện trong ảnh.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Che tên tài khoản, số điện thoại, mật khẩu và mã xác thực. Kiểm tra cả những thông báo khác có thể xuất hiện trong ảnh.",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 3,
+        "text": "Có nên cài lại ứng dụng khi chưa biết dữ liệu tài khoản có được lưu không?",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Có nên cài lại ứng dụng khi chưa biết dữ liệu tài khoản có được lưu không?",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "level": 0,
+        "text": "Hãy kiểm tra cách lưu dữ liệu và nguồn cài đặt trước. Nếu chưa rõ, hãy hỏi kênh hỗ trợ đã xác minh để tránh mất dữ liệu cục bộ.",
+        "num_id": "",
+        "num_format": "",
+        "quote": false,
+        "runs": [
+          {
+            "text": "Hãy kiểm tra cách lưu dữ liệu và nguồn cài đặt trước. Nếu chưa rõ, hãy hỏi kênh hỗ trợ đã xác minh để tránh mất dữ liệu cục bộ.",
+            "href": ""
+          }
+        ]
+      }
+    ]
   }
 }

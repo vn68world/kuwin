@@ -227,6 +227,10 @@ def main():
                 if rows and any(any(cell for cell in row) for row in rows):
                     body.append({'type': 'table', 'rows': rows, 'rich_rows': table_rich_data(obj)})
         output[page] = {'source': docname, **meta, 'images': specs, 'body': body}
+    # This source places its SEO and image notes after the article.
+    from extract_kuwin_app_article import PAGE, SOURCE, extract
+    if (ROOT / 'article' / SOURCE).is_file():
+        output[PAGE] = extract()
     data_file.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding='utf-8')
     print(f'Updated content from {sum(1 for name in DOCS.values() if (ROOT / "article" / name).is_file())} available DOCX files without modifying them.')
 
